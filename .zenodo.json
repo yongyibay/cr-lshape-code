@@ -1,0 +1,11 @@
+{
+  "title": "Code and data for: Optimal vorticity approximation by the Ciarlet-Raviart method on graded Cartesian meshes of an L-shaped domain",
+  "upload_type": "software",
+  "description": "Code and stored results behind every number, table and figure of the paper and its supplementary materials: the main solver for the Ciarlet-Raviart method with tensor-product splines on the L-shaped domain, stream-function and p-version runs, an independent extended-precision check, the corner exponents, the supplementary experiments and the table builders.",
+  "creators": [
+    {"name": "Bay, Yong Yi"},
+    {"name": "Yearick, Kallie"}
+  ],
+  "license": "MIT",
+  "keywords": ["Ciarlet-Raviart method", "biharmonic equation", "stream function-vorticity formulation", "corner singularity", "graded meshes", "tensor-product splines"]
+}
