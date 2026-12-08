@@ -1,0 +1,147 @@
+  [ok]   self-test: iv.sin/cos/exp enclosures contain exact-rational Taylor values at 60 random points (point and wide intervals)
+
+=== exact symbolic checks (sympy) ===
+  [ok]   det of the clamped 4x4 system (generic basis) = -4*(sin^2(lam*theta0) - lam^2 sin^2(theta0))
+  [ok]   the four generic basis functions r^(1+lam)*{cos,sin}((lam+-1)theta) are biharmonic
+  [ok]   r^2*{1, theta, cos 2theta, sin 2theta} are biharmonic
+  [ok]   lam = 1 determinant D1(theta0) = 8 sin(theta0) (sin(theta0) - theta0 cos(theta0))
+  [ok]   D1(theta0) = -4 * dF/dlam at lam = 1  (F = sin^2(lam theta0) - lam^2 sin^2 theta0)
+    M1(theta0) = [[1, 0, 1, 0], [0, 1, 0, 2], [1, theta0, cos(2*theta0), sin(2*theta0)], [0, 1, -2*sin(2*theta0), 2*cos(2*theta0)]]
+  [ok]   r*{cos, sin, theta cos, theta sin}(theta) are biharmonic
+  [ok]   lam = 0 determinant = theta0**2 - sin(theta0)**2 (nonzero for theta0 > 0): lam = 0 carries no clamped mode either
+  [ok]   theta0 = 3pi/2: D1 = 8, rank 4: lam = 1 carries no nonzero clamped mode
+  [ok]   theta0 = pi/2: D1 = 8, rank 4: lam = 1 carries no nonzero clamped mode
+
+=== self-test of the zero counters ===
+  [ok]   both counters return the known number of zeros (0, 1 or 2) on 10 small test rectangles
+  [ok]   edge at 0.5445 (root inside): 1 zero, 268 pieces; edge at 0.54448 (root outside): 0 zeros, 272 pieces
+  [ok]   a contour through the root lam = 1 is refused (no count returned)
+  [ok]   3pi/2, |Re| <= 10, |Im| <= 2, eps = +1: 31 zeros (interval count, 256 pieces) = Lipschitz count = number found by Newton search
+  [ok]   3pi/2, |Re| <= 10, |Im| <= 2, eps = -1: 29 zeros (interval count, 256 pieces) = Lipschitz count = number found by Newton search
+
+=== theta0 = 3pi/2, rectangle |Re lam| <= 1.6, |Im lam| <= 1  (A: 3pi/2, 0 < Re <= 1.6) ===
+  [ok]   a-priori: sinh(theta0*b) - sqrt(a^2+b^2) >= 53.7676 > 0, so no root with |Re| <= a, |Im| >= b
+ equation sin(lam*theta0) = - lam*sin(theta0)   [f = sin(theta0*lam) - lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 0.5444837367824639 0.0i
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 1.629257376759570 0.2312505471151075i
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 3 zeros in the rectangle = 3 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 3
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (23 zero-free boxes, 0.0s): zeros are exactly the 2 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.2)
+    root  0.5444837367824639 (real)   (enclosure width 4.81e-35, uniqueness square half-width 0.2)
+ equation sin(lam*theta0) = + lam*sin(theta0)   [f = sin(theta0*lam) + lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 0.9085291898460988 0.0i
+  [ok]     f' != 0 on the square of half-width 0.03 around it (at most one root there; simple)
+  [ok]   lam = 1 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.03 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 5 zeros in the rectangle = 5 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 5
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (54 zero-free boxes, 0.0s): zeros are exactly the 3 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.3)
+    root  0.9085291898460988 (real)   (enclosure width 1.56e-34, uniqueness square half-width 0.03)
+    root  1.000000000000000 (real)   (enclosure width 0.0, uniqueness square half-width 0.03)
+
+=== theta0 = 3pi/2, rectangle |Re lam| <= 2.6, |Im lam| <= 1  (C: 3pi/2, 0 < Re <= 2.6) ===
+  [ok]   a-priori: sinh(theta0*b) - sqrt(a^2+b^2) >= 52.8687 > 0, so no root with |Re| <= a, |Im| >= b
+ equation sin(lam*theta0) = - lam*sin(theta0)   [f = sin(theta0*lam) - lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 0.5444837367824639 0.0i
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 1.629257376759570 0.2312505471151075i
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 2.971843773159274 0.3739312054164139i
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 7 zeros in the rectangle = 7 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 7
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (36 zero-free boxes, 0.0s): zeros are exactly the 3 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.2)
+    root  0.5444837367824639 (real)   (enclosure width 4.81e-35, uniqueness square half-width 0.2)
+    root  1.629257376759570 +- 0.2312505471151075 i   (enclosure width 9.63e-35, uniqueness square half-width 0.2)
+ equation sin(lam*theta0) = + lam*sin(theta0)   [f = sin(theta0*lam) + lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 0.9085291898460988 0.0i
+  [ok]     f' != 0 on the square of half-width 0.03 around it (at most one root there; simple)
+  [ok]   lam = 1 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.03 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 2.301327060714402 0.3158367455250936i
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 9 zeros in the rectangle = 9 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 9
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (69 zero-free boxes, 0.0s): zeros are exactly the 4 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.3)
+    root  0.9085291898460988 (real)   (enclosure width 1.56e-34, uniqueness square half-width 0.03)
+    root  1.000000000000000 (real)   (enclosure width 0.0, uniqueness square half-width 0.03)
+    root  2.301327060714402 +- 0.3158367455250936 i   (enclosure width 1.44e-34, uniqueness square half-width 0.3)
+
+=== theta0 = pi/2, rectangle |Re lam| <= 2.8, |Im lam| <= 2  (B: pi/2, 0 < Re <= 2.8) ===
+  [ok]   a-priori: sinh(theta0*b) - sqrt(a^2+b^2) >= 8.10781 > 0, so no root with |Re| <= a, |Im| >= b
+ equation sin(lam*theta0) = + lam*sin(theta0)   [f = sin(theta0*lam) - lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   lam = 1 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 3 zeros in the rectangle = 3 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 3
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (29 zero-free boxes, 0.0s): zeros are exactly the 2 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.2)
+    root  1.000000000000000 (real)   (enclosure width 0.0, uniqueness square half-width 0.2)
+ equation sin(lam*theta0) = - lam*sin(theta0)   [f = sin(theta0*lam) + lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 2.739593356324596 1.119024534342417i
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 5 zeros in the rectangle = 5 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 5
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (19 zero-free boxes, 0.0s): zeros are exactly the 2 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.3)
+    root  2.739593356324596 +- 1.119024534342417 i   (enclosure width 2.41e-34, uniqueness square half-width 0.3)
+
+=== theta0 = pi/2, rectangle |Re lam| <= 6, |Im lam| <= 2  (C: pi/2, 0 < Re <= 6) ===
+  [ok]   a-priori: sinh(theta0*b) - sqrt(a^2+b^2) >= 5.22418 > 0, so no root with |Re| <= a, |Im| >= b
+ equation sin(lam*theta0) = + lam*sin(theta0)   [f = sin(theta0*lam) - lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   lam = 1 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.2 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 4.808250761274224 1.463928121698337i
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 7 zeros in the rectangle = 7 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 7
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (46 zero-free boxes, 0.0s): zeros are exactly the 3 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.2)
+    root  1.000000000000000 (real)   (enclosure width 0.0, uniqueness square half-width 0.2)
+    root  4.808250761274224 +- 1.463928121698337 i   (enclosure width 2.89e-34, uniqueness square half-width 0.3)
+ equation sin(lam*theta0) = - lam*sin(theta0)   [f = sin(theta0*lam) + lam]
+  [ok]   lam = 0 is an exact root
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   interval Newton: unique simple root near 2.739593356324596 1.119024534342417i
+  [ok]     f' != 0 on the square of half-width 0.3 around it (at most one root there; simple)
+  [ok]   argument principle (interval, 256 pieces, 0.0s): 5 zeros in the rectangle = 5 verified ones (0, and +-/conjugates of the roots below)
+  [ok]   cross-check, Lipschitz/point-value winding count (256 pieces): 5
+  [ok]   exhaustive subdivision of [0,a]x[0,b] (22 zero-free boxes, 0.0s): zeros are exactly the 2 verified ones
+    root  0.0 (real)   (enclosure width 0.0, uniqueness square half-width 0.3)
+    root  2.739593356324596 +- 1.119024534342417 i   (enclosure width 2.41e-34, uniqueness square half-width 0.3)
+
+=== table of the paper (10 decimals) ===
+  [ok]   3pi/2: table value 0.5444837368  is the correct 10-decimal rounding of a verified root
+  [ok]   3pi/2: table value 0.9085291898  is the correct 10-decimal rounding of a verified root
+  [ok]   3pi/2: table value 1.6292573768 +- 0.2312505471 i is the correct 10-decimal rounding of a verified root
+  [ok]   3pi/2: table value 2.3013270607 +- 0.3158367455 i is the correct 10-decimal rounding of a verified root
+  [ok]   pi/2: table value 2.7395933563 +- 1.1190245343 i is the correct 10-decimal rounding of a verified root
+  [ok]   pi/2: table value 4.8082507613 +- 1.4639281217 i is the correct 10-decimal rounding of a verified root
+  strips covered: 3pi/2: 0 < Re lam <= 2.6;  pi/2: 0 < Re lam <= 6;  no root other than the tabulated ones and lam = 1
+
+=== claims ===
+  [ok]   (A) 3pi/2: roots with 0 < Re lam <= 1.6 are exactly sigma (sin(3pi lam/2) = lam), lam_2 and 1 (sin(3pi lam/2) = -lam); all simple
+  [ok]   (A) 3pi/2: the next roots (two conjugate pairs, 1.629.. and 2.301..) have real part >= 1.62925737676 > 1.6
+  [ok]   (B) pi/2: roots with 0 < Re lam <= 2.8 are exactly lam = 1 and kappa +- i tau = 2.739593356324596 +- 1.119024534342417 i (simple)
+
+ALL CHECKS PASSED  (5 s)

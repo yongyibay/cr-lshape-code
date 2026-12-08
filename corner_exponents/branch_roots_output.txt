@@ -1,0 +1,14 @@
+theta = 3pi/2: roots with 0 < Re lam <= 2.6
+  real  0.544483736782  factor sign 1
+  real  0.908529189846  factor sign -1
+  real  1 (spurious)  factor sign -1
+  g(0+) = 3.2480996
+  branch j=2: lam = (1.62925737676 + 0.231250547115j)  (residual 9.33e-31)
+  branch j=3: lam = (2.30132706071 + 0.315836745525j)  (residual 4.07e-31)
+  branch j=4: Re lam > 2.955 > 2.6; stop
+theta = pi/2: roots with 0 < Re lam <= 6
+  real  1 (spurious)  factor sign 1
+  g(0+) = 0.33067409
+  branch j=1: lam = (2.73959335632 + 1.11902453434j)  (residual 7.89e-31)
+  branch j=2: lam = (4.80825076127 + 1.4639281217j)  (residual 8.13e-31)
+  branch j=3: Re lam > 6.561 > 6; stop

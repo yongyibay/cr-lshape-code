@@ -1,0 +1,302 @@
+{
+ "kappa": 2.739593356324596,
+ "lam2": 0.9085291898460989,
+ "sources": [
+  {
+   "quantity": "cmax0 p=2 beta_c=1 disk rate (proxy) n=2048",
+   "value": 2.5888710019900967,
+   "printed": "2.59",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=cmax0 p=2 beta_c=1, row n=2048",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "cmax0 p=2 beta_c=2 disk rate (proxy) n=2048",
+   "value": 3.0005704105628137,
+   "printed": "3.00",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=cmax0 p=2 beta_c=2, row n=2048",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "cmax0 p=2 beta_c=1 fitted disk exponent",
+   "value": 2.6869999999998693,
+   "printed": "2.69",
+   "file": "convex_corner/results/proxy_oscfit.json",
+   "selector": "entry kind=cmax0 p=2 beta_c=1 (ns 512..2048)",
+   "field": "fit_disk.s"
+  },
+  {
+   "quantity": "cmax0 p=2 beta_c=1 CR err n=256",
+   "value": 0.00020255773427100212,
+   "printed": "$2.03\\mathrm{e}{-4}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=cmax0 p=2 beta_c=1, row n=256",
+   "field": "err"
+  },
+  {
+   "quantity": "cmax0 p=2 beta_c=2 CR err n=256",
+   "value": 4.248943099801824e-05,
+   "printed": "$4.25\\mathrm{e}{-5}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=cmax0 p=2 beta_c=2, row n=256",
+   "field": "err"
+  },
+  {
+   "quantity": "cmax0 p=2 err ratio beta_c=1/2 n=256",
+   "value": 4.767249866924546,
+   "printed": "4.77",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "quotient of the two err values above",
+   "field": "err/err"
+  },
+  {
+   "quantity": "cmax0 p=3 beta_c=1 disk rate (proxy) n=2048",
+   "value": 2.9023011845165567,
+   "printed": "2.90",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=cmax0 p=3 beta_c=1, row n=2048",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "cmax0 p=3 beta_c=2 disk rate (proxy) n=2048",
+   "value": 4.006261717249192,
+   "printed": "4.01",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=cmax0 p=3 beta_c=2, row n=2048",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "cmax0 p=3 beta_c=1 CR err n=256",
+   "value": 0.00038942367590776093,
+   "printed": "$3.89\\mathrm{e}{-4}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=cmax0 p=3 beta_c=1, row n=256",
+   "field": "err"
+  },
+  {
+   "quantity": "cmax0 p=3 beta_c=2 CR err n=256",
+   "value": 5.855216472763216e-05,
+   "printed": "$5.86\\mathrm{e}{-5}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=cmax0 p=3 beta_c=2, row n=256",
+   "field": "err"
+  },
+  {
+   "quantity": "cmax0 p=3 err ratio beta_c=1/2 n=256",
+   "value": 6.65088434764535,
+   "printed": "6.65",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "quotient of the two err values above",
+   "field": "err/err"
+  },
+  {
+   "quantity": "c0 p=2 beta_c=1 disk rate (proxy) n=1024",
+   "value": 2.631493635392464,
+   "printed": "2.63",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=c0 p=2 beta_c=1, row n=1024",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "c0 p=2 beta_c=2 disk rate (proxy) n=1024",
+   "value": 2.9980529533149123,
+   "printed": "3.00",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=c0 p=2 beta_c=2, row n=1024",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "c0 p=2 beta_c=1 fitted disk exponent",
+   "value": 2.6724999999998706,
+   "printed": "2.67",
+   "file": "convex_corner/results/proxy_oscfit.json",
+   "selector": "entry kind=c0 p=2 beta_c=1 (ns 512..2048)",
+   "field": "fit_disk.s"
+  },
+  {
+   "quantity": "c0 p=2 beta_c=1 CR err n=128",
+   "value": 0.0005391294369752119,
+   "printed": "$5.39\\mathrm{e}{-4}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=c0 p=2 beta_c=1, row n=128",
+   "field": "err"
+  },
+  {
+   "quantity": "c0 p=2 beta_c=2 CR err n=128",
+   "value": 0.0001765406438980222,
+   "printed": "$1.77\\mathrm{e}{-4}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=c0 p=2 beta_c=2, row n=128",
+   "field": "err"
+  },
+  {
+   "quantity": "c0 p=2 err ratio beta_c=1/2 n=128",
+   "value": 3.0538544839942765,
+   "printed": "3.05",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "quotient of the two err values above",
+   "field": "err/err"
+  },
+  {
+   "quantity": "c0 p=3 beta_c=1 disk rate (proxy) n=1024",
+   "value": 2.2502590430066998,
+   "printed": "2.25",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=c0 p=3 beta_c=1, row n=1024",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "c0 p=3 beta_c=2 disk rate (proxy) n=1024",
+   "value": 4.003146070589058,
+   "printed": "4.00",
+   "file": "convex_corner/results/proxy_tensor.json",
+   "selector": "series kind=c0 p=3 beta_c=2, row n=1024",
+   "field": "rate_diskc"
+  },
+  {
+   "quantity": "c0 p=3 beta_c=1 CR err n=64",
+   "value": 0.002035009089329475,
+   "printed": "$2.04\\mathrm{e}{-3}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=c0 p=3 beta_c=1, row n=64",
+   "field": "err"
+  },
+  {
+   "quantity": "c0 p=3 beta_c=2 CR err n=64",
+   "value": 0.0005645627458136654,
+   "printed": "$5.65\\mathrm{e}{-4}$",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "series kind=c0 p=3 beta_c=2, row n=64",
+   "field": "err"
+  },
+  {
+   "quantity": "c0 p=3 err ratio beta_c=1/2 n=64",
+   "value": 3.604575584236535,
+   "printed": "3.60",
+   "file": "convex_corner/results/exp1_main.json",
+   "selector": "quotient of the two err values above",
+   "field": "err/err"
+  },
+  {
+   "quantity": "c0 p=1 S2 uniform rate n=128",
+   "value": 0.9116129759976689,
+   "printed": "0.91",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=1 label=uniform, row n=128",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "c0 p=1 S2 crit rate n=256",
+   "value": 1.9996122091498085,
+   "printed": "2.00",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=1 label=crit, row n=256",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "c0 p=1 S2 super rate n=256",
+   "value": 1.999585853693421,
+   "printed": "2.00",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=1 label=super, row n=256",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "c0 p=1 S2 crit disk part increase n=128->256",
+   "value": 0.023277592749127607,
+   "printed": "0.0233",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=1 label=crit, rows n=128,256",
+   "field": "n^(2(p+1)) best_disk0^2 (difference)"
+  },
+  {
+   "quantity": "c0 p=1 S2 super disk part increase n=128->256",
+   "value": -0.00048038884168229157,
+   "printed": "$-$0.0005",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=1 label=super, rows n=128,256",
+   "field": "n^(2(p+1)) best_disk0^2 (difference)"
+  },
+  {
+   "quantity": "c0 p=2 S2 uniform rate n=128",
+   "value": 0.9085063389431941,
+   "printed": "0.91",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=2 label=uniform, row n=128",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "c0 p=2 S2 crit rate n=128",
+   "value": 2.996774450093924,
+   "printed": "3.00",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=2 label=crit, row n=128",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "c0 p=2 S2 super rate n=128",
+   "value": 2.9949561537928866,
+   "printed": "2.99",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=2 label=super, row n=128",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "c0 p=2 S2 crit disk part increase n=64->128",
+   "value": 0.15348028586408746,
+   "printed": "0.1535",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=2 label=crit, rows n=64,128",
+   "field": "n^(2(p+1)) best_disk0^2 (difference)"
+  },
+  {
+   "quantity": "c0 p=2 S2 super disk part increase n=64->128",
+   "value": 0.010700807115951172,
+   "printed": "0.0107",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=c0 p=2 label=super, rows n=64,128",
+   "field": "n^(2(p+1)) best_disk0^2 (difference)"
+  },
+  {
+   "quantity": "cmax0 p=2 S2 uniform rate n=128",
+   "value": 0.908501077581448,
+   "printed": "0.91",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=cmax0 p=2 label=uniform, row n=128",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "cmax0 p=2 S2 crit rate n=256",
+   "value": 3.0016289321925296,
+   "printed": "3.00",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=cmax0 p=2 label=crit, row n=256",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "cmax0 p=2 S2 super rate n=256",
+   "value": 3.003131252451125,
+   "printed": "3.00",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=cmax0 p=2 label=super, row n=256",
+   "field": "rate_err"
+  },
+  {
+   "quantity": "cmax0 p=2 S2 crit disk part increase n=128->256",
+   "value": 0.15464515016007785,
+   "printed": "0.1546",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=cmax0 p=2 label=crit, rows n=128,256",
+   "field": "n^(2(p+1)) best_disk0^2 (difference)"
+  },
+  {
+   "quantity": "cmax0 p=2 S2 super disk part increase n=128->256",
+   "value": -0.0037870410847690716,
+   "printed": "$-$0.0038",
+   "file": "convex_corner/results/exp2_main.json",
+   "selector": "series kind=cmax0 p=2 label=super, rows n=128,256",
+   "field": "n^(2(p+1)) best_disk0^2 (difference)"
+  }
+ ]
+}

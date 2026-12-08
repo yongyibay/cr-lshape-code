@@ -1,0 +1,28 @@
+\begin{table}[tbhp]
+\footnotesize
+\caption{Smooth load $f=1$, $p=2,3$, meshes $t_j=I_{j/n}(\beta,\beta_c)$ of \cref{sm:smooth-setup}. Columns 5--9: observed rates $\log_2(d_{n/2}/d_n)$, $d_n=\norm{\omega_h^n-\omega_h^{2n}}$ (blank: not computed); $r_{\mathrm{pred}}=\min(\sigma\beta,\kappa\beta_c,p+1)$, up to logarithmic factors (the rate of the upper bound of \cref{thm:rates}; not proved to be attained when $\kappa\beta_c<\min(\sigma\beta,p+1)$). Columns 10--13: at the level $n$ given, $d_n$, the fraction of $d_n^2$ from the squares of half-width $1/4$ about the convex corners, and the quotient of $d_n$ for $\beta_c=1$ and $\beta_c=2$. For $p=3$, $\beta=9.18$, $\beta_c=1$ the level $n=256$ is not used (aspect ratio beyond the range of the extended precision validation).}\label{tab:supp-smooth}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{5}{c}{rate at} & & & & \\
+\cmidrule(lr){5-9}
+space & $\beta$ & $\beta_c$ & $r_{\mathrm{pred}}$ & $n=8$ & $16$ & $32$ & $64$ & $128$ & $n$ & $d_n$ & conv. & quotient \\
+\midrule
+$C^0Q_2$ & 5.51 & 1 & 2.74 & 1.07 & 2.12 & 2.81 & 2.56 &  & 64 & $1.56\mathrm{e}{-5}$ & 0.76 & 5.0 \\
+ &  & 2 & 3.00 & 2.42 & 2.39 & 2.63 & 2.72 &  &  & $3.12\mathrm{e}{-6}$ & 0.05 &  \\
+ & 6.89 & 1 & 2.74 & 0.75 & 1.80 & 2.63 &  &  & 32 & $1.73\mathrm{e}{-4}$ & 0.62 & 8.4 \\
+ &  & 2 & 3.00 & 2.66 & 2.39 & 2.85 &  &  &  & $2.07\mathrm{e}{-5}$ & 0.20 &  \\
+\addlinespace
+$C^{1}$, $C^0$ at $0$ & 5.51 & 1 & 2.74 &  & 2.09 & 2.89 & 2.29 & 2.23 & 128 & $5.13\mathrm{e}{-6}$ & 0.96 & 9.4 \\
+ &  & 2 & 3.00 &  & 2.52 & 2.73 & 2.79 & 2.83 &  & $5.43\mathrm{e}{-7}$ & 0.03 &  \\
+ & 6.89 & 1 & 2.74 &  & 1.68 & 2.72 & 2.58 &  & 64 & $3.73\mathrm{e}{-5}$ & 0.81 & 12.6 \\
+ &  & 2 & 3.00 &  & 2.37 & 3.12 & 3.09 &  &  & $2.96\mathrm{e}{-6}$ & 0.20 &  \\
+\addlinespace
+$C^{2}$, $C^0$ at $0$ & 7.35 & 1 & 2.74 &  & 2.33 & 2.09 & 1.76 & 2.57 & 128 & $3.47\mathrm{e}{-6}$ & 1.00 & 71.5 \\
+ &  & 2 & 4.00 &  & 2.85 & 3.42 & 3.77 & 3.82 &  & $4.86\mathrm{e}{-8}$ & 0.06 &  \\
+ & 9.18 & 1 & 2.74 &  & 1.99 & 2.41 & 1.59 &  & 64 & $3.22\mathrm{e}{-5}$ & 0.92 & 48.4 \\
+ &  & 2 & 4.00 &  & 2.72 & 3.59 & 4.09 &  &  & $6.66\mathrm{e}{-7}$ & 0.60 &  \\
+\bottomrule
+\end{tabular}
+\end{table}
