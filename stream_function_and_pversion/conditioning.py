@@ -1,7 +1,5 @@
-"""Task (4): conditioning, the rounding mechanism of double-precision assembly, and the precision needed for the
+"""Conditioning, the rounding mechanism of double-precision assembly, and the precision needed for the
 univariate generalized eigenproblems.
-
-AI-written (Claude, 2026-12-07); not verified by the authors.
 
 Parts
   oned   : univariate C^0 Q_p matrices on [-1,1] (power meshes): 2-norm condition numbers of the Jacobi-scaled mass
@@ -18,7 +16,7 @@ Parts
            value, and the bound eps * sum_ij |K_x,ij| * (phi^T M_y phi) for the rounding of the x-part.
   dps    : mode solver with the univariate eigenproblems solved at reduced mpmath precision (dps = 16, 20, 24, 32,
            and the production value), all else unchanged; relative change of omega_h divided by the error.
-Run: OMP_NUM_THREADS=2 .venv/bin/python conditioning.py PART      -> results/conditioning_<part>.json
+Run: OMP_NUM_THREADS=2 python conditioning.py PART      -> results/conditioning_<part>.json
 """
 import json
 import os

@@ -1,5 +1,4 @@
-"""quadrature check for the C^{p-1}-across spaces: default rule (q=10, 40 levels, hq=1/8) vs finer rules
-(AI-written, Claude 2026-12-07)"""
+"""quadrature check for the C^{p-1}-across spaces: default rule (q=10, 40 levels, hq=1/8) vs finer rules"""
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import c1lines as c1

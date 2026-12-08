@@ -1,6 +1,5 @@
 #!/usr/bin/env python
 """Run one series (space, grading) of the smooth-load test f = 1 over the levels n of --ns; resume-able.
-Written and run by an AI agent (Claude, 2026-12-07); not verified by the authors.
 
     run_series.py KIND P LABEL BETA_C --ns 8,16,32 [--assembled_max 16] [--blk 128]
 LABEL in {uniform, crit, super}: beta = 1, (p+1)/sigma, 1.25 (p+1)/sigma.

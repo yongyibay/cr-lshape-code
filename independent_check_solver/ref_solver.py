@@ -1,5 +1,5 @@
 """Independent extended-precision reference solver for the Ciarlet-Raviart (CR) method on the L-shaped domain
-(revision 2026-12-06 of the SINUM draft, task L2).  Shares no solver code with scripts/mode_solver.py.
+(SINUM paper).  Shares no solver code with scripts/mode_solver.py.
 
 Discretization (paper, section 2): Omega = (-1,1)^2 minus [0,1)^2, V_R = S (x) S with breakpoints +-(j/n)^beta
 (the double-precision breakpoints of the paper's code, taken as exact dyadic rationals), V_h = V_R|Omega,
@@ -17,7 +17,7 @@ Method (paper (2.4)/(2.6)): omega_h = omega_f - P_H omega_f.
     scaling; omega_h = L_M^{-T} (I - Q Q^T) L_M^T omega_f.  No normal equations.
   * Loads and errors: own quadrature (anisotropic quadtree refinement toward the origin with leaf size <= eta *
     distance to 0, tensor Gauss-Legendre on leaves, Duffy transform with power grading on the cells touching 0).
-  * Manufactured f, omega: taken from scripts/cr_lshape_numerics.fields (allowed by the task) and cross-checked
+  * Manufactured f, omega: taken from scripts/cr_lshape_numerics.fields and cross-checked
     against an independent mpmath implementation (own sigma, own wedge null vector, mp.diff derivatives).
 """
 import ctypes

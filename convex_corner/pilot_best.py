@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Pilot (used to fix the amplitude A): L2 best approximation in V_h of the two parts of omega separately, the
 re-entrant part -Delta(S_1 b) and the convex part -Delta(chi Re(r_c^{1+lam} Phi)) with amplitude 1, on the
-(beta, beta_c) meshes of experiment 1.  No CR solve.  AI-written (Claude, 2026-12-06).
+(beta, beta_c) meshes of experiment 1.  No CR solve.
 Output: results/pilot_best.json, logs/pilot_best.log."""
 import json
 import os

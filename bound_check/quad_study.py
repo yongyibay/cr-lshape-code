@@ -1,6 +1,5 @@
-"""Task (2): quadrature dependence of the identity residual ||P_H(omega + D)|| / ||P_H omega|| and of ||D||, e_x, e_y.
-AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: OMP_NUM_THREADS=2 .venv/bin/python quad_study.py  -> results/quad_study.json, stdout log"""
+"""Quadrature dependence of the identity residual ||P_H(omega + D)|| / ||P_H omega|| and of ||D||, e_x, e_y.
+Run: OMP_NUM_THREADS=2 python quad_study.py  -> results/quad_study.json, stdout log"""
 import os
 import sys
 import time

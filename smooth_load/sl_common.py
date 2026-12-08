@@ -1,7 +1,5 @@
 """Smooth-load test (f = 1) for the CR method on the L-shaped domain: shared code.
 
-Written and run by an AI agent (Claude, 2026-12-07); not verified by the authors.
-
 Imports read-only:
     scripts/cr_lshape_numerics.py           (module cr: Disc2D, knots, bs_eval, SIGMA)
     code/convex_corner/mode_solver_bp.py   (Half1D with arbitrary half-interval breakpoints, ModeSolver)

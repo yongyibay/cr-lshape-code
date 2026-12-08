@@ -1,5 +1,5 @@
 #!/bin/bash
-# production sequence for task (1); one process at a time; watchdog.sh must be running
+# production sequence of bound_run.py; one process at a time; watchdog.sh must be running
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
 PY=${PYTHON:-python3}

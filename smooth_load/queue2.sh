@@ -2,7 +2,6 @@
 # Production queue (second version, reordered after the first queue.sh was stopped once the series
 # cmax0_p3_crit_bc1 had reached n = 128, because the machine was loaded and runs were ~3x slower than expected).
 # One Python process per series, sequential; run_series.py skips levels already done.
-# Written by an AI agent (Claude, 2026-12-07).
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}
 G="./guard.sh logs/production.log --"

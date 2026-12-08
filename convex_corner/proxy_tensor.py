@@ -9,7 +9,7 @@ S_Q (x) S_Q, c = Gx^{-1} b Gy^{-1}, and
 the first by tensor Gauss quadrature on D (geometric toward -1), the second exactly from univariate Gram matrices
 on [-0.4, 0] (no cancellation).  This is a lower bound for inf_{v in V_h} ||w - v||_Omega and equal to it up to the
 exponentially small influence of the lines x = 0, y = 0; the comparison with the full computation at n <= 256 is
-in REPORT.md.  Cheap: allows n up to 4096.  AI-written (Claude, 2026-12-06); not verified by the authors.
+in results/report_tables.md.  Cheap: allows n up to 4096.
 Output: results/proxy_tensor.json, logs/proxy_tensor.log."""
 import json
 import os

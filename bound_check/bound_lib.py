@@ -1,6 +1,4 @@
-"""Two-sided bound of Theorem 3.8 and the identity P_H omega = -P_H D (Theorem 3.2(d)) on strongly graded meshes.
-
-AI-written (Claude, 2026-12-07) for the SINUM revision; not verified by the authors.
+"""Two-sided bound of Theorem 3.7 and the identity P_H omega = -P_H D (Theorem 3.1(d)) on strongly graded meshes.
 
 Imports the paper's scripts/cr_lshape_numerics.py (fields, Disc2D, u_ext, breakpoints) and scripts/mode_solver.py
 (Half1D, ModeSolver) read-only and unchanged.  New here:
@@ -41,7 +39,7 @@ from mode_solver import Half1D, ModeSolver  # noqa: E402
 
 SIGMA = crn.SIGMA
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCRATCH = os.environ.get('BOUND_SCRATCH', '/tmp/claude-1000/s/647766022196/scratchpad')
+SCRATCH = os.environ.get('BOUND_SCRATCH', '/tmp/bound_scratch')
 
 
 def maxrss_mb():

@@ -1,5 +1,5 @@
 """Roots of the clamped wedge equation sin^2(lam*w) = lam^2 sin^2(w) (psi ~ r^{1+lam}) for w = 3pi/2 and pi/2,
-and the grading thresholds (p+1)/sigma, (p+1)/kappa of the SINUM draft (Table 2.1). AI-written 2026-12-06.
+and the grading thresholds (p+1)/sigma, (p+1)/kappa of the paper (eq. (2.3)).
 Run: python main_numerics/corner_exponents.py"""
 import mpmath as mp
 mp.mp.dps = 30

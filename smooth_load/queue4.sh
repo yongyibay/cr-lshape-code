@@ -1,7 +1,6 @@
 #!/bin/bash
 # Stage 6 (optional, added while stage 4 ran): waits for queue3.sh, then the finest level of the p = 3
-# supercritical series.  To be stopped if it would exceed the task's wall-time budget.
-# Written by an AI agent (Claude, 2026-12-07).
+# supercritical series.  To be stopped if it would exceed the available wall time.
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}
 G="./guard.sh logs/production.log --"

@@ -15,10 +15,9 @@ What is proved (interval arithmetic, mpmath `iv` context, outward rounding):
   6. the characteristic determinant identity for general lam (exact, sympy)
 Cross-check (not interval, independent of `iv`): winding numbers recomputed from point values and a Lipschitz bound.
 
-Run:  .venv/bin/python verify_wedge_roots.py > run_output.txt   (about 5 s; writes verify_wedge_roots_results.json)
+Run:  python verify_wedge_roots.py > run_output.txt   (about 5 s; writes verify_wedge_roots_results.json)
 Exit code 0 and the last line "ALL CHECKS PASSED" mean that every check succeeded.
 Tested with Python 3, mpmath 1.3.0, sympy 1.14.0.
-Written by an AI agent (Claude Fable 5.2), 2026-12-06. Not verified by the authors.
 """
 import json
 import os

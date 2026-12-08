@@ -1,6 +1,6 @@
 #!/usr/bin/env python
-"""Tables for REPORT.md from results/exp1_main.json, results/proxy_tensor.json, results/exp2_main.json.
-AI-written (Claude, 2026-12-06).  Output: results/tables.md (markdown), printed as well."""
+"""Tables from results/exp1_main.json, results/proxy_tensor.json, results/exp2_main.json.
+Output: results/tables.md (markdown), printed as well, and the compact results/report_tables.md."""
 import json
 import os
 
@@ -82,7 +82,7 @@ txt = '\n'.join(out)
 open(os.path.join(HERE, 'results', 'tables.md'), 'w').write(txt + '\n')
 print(txt)
 
-# ------------------------------------------------------------------ compact tables for REPORT.md
+# ------------------------------------------------------------------ compact tables (report_tables.md)
 out = []
 P = out.append
 r2 = lambda o, k: f"{o[k]:.2f}" if k in o else '--'

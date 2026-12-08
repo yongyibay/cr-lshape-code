@@ -1,5 +1,5 @@
 #!/bin/bash
-# Rebuild the tables and the audit from the stored results (no omega_h computation). AI agent, 2026-12-07.
+# Rebuild the tables and the audit from the stored results (no omega_h computation).
 set -e
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}

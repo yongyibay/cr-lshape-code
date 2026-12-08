@@ -4,7 +4,7 @@ Real roots: bisection on sin(theta*lam) -+ lam in (0, 1].
 Nonreal roots in the upper half-plane: for each branch j with j*pi > g(0+), the unique eta > 0 with
 g(eta) = theta*sin t(eta)*cosh(theta*eta) - t(eta) = j*pi, t(eta) = arccos(eta/sinh(theta*eta)),
 and lam = (j*pi + t)/theta + i*eta, a root of sin(theta*lam) = (-1)^j lam.
-AI-written (Claude Opus 5.5, 2026-12-07). Run: python branch_roots.py   (needs mpmath)
+Run: python branch_roots.py   (needs mpmath)
 """
 import mpmath as m
 

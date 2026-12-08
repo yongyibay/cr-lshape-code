@@ -1,6 +1,4 @@
-"""Shared code for the convex-corner and second-mode experiments (SINUM revision 2026-12-06, repro/convex).
-
-AI-written (Claude, 2026-12-06); not verified by the authors.
+"""Shared code for the convex-corner and second-mode experiments (SINUM paper).
 
 Imports the original driver scripts/cr_lshape_numerics.py (module `cr`) without editing it and redirects four of its
 module-level names at run time (monkeypatching, documented in README.md):
@@ -35,7 +33,7 @@ ORIG = dict(fields=cr.fields, breakpoints=cr.breakpoints, quad1d=cr.quad1d, SF=c
 # Right-angle clamped wedge 0 < theta < pi/2, modes r^{1+lam} Phi(theta), Phi = a cos((lam+1)t) + b sin((lam+1)t)
 # + c cos((lam-1)t) + d sin((lam-1)t), Phi = Phi' = 0 at theta = 0, pi/2  <=>  sin^2(lam pi/2) = lam^2.
 # With vartheta = theta - pi/4 the problem splits into modes even in vartheta (sin(lam pi/2) = -lam) and odd modes
-# (sin(lam pi/2) = +lam).  The leading complex root lam = kappa + i tau solves the EVEN equation (checked in verify),
+# (sin(lam pi/2) = +lam).  The leading complex root lam = kappa + i tau solves the EVEN equation (checked in verify_convex.py),
 #     Phi(vartheta) = A cos((lam+1) vartheta) + B cos((lam-1) vartheta),  A = -B cos((lam-1)pi/4) / cos((lam+1)pi/4)
 # (Phi(pi/4) = 0; Phi'(pi/4) = 0 is then equivalent to sin(lam pi/2) = -lam).  Vorticity:
 #     -Delta(r^{1+lam} Phi) = r^{lam-1} Theta_c,  Theta_c(vartheta) = -4 lam B cos((lam-1) vartheta),

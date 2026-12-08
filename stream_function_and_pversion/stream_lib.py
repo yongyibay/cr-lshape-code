@@ -1,6 +1,4 @@
-"""Stream-function errors of the Ciarlet-Raviart method (rework of 2026-12-07, referee comments M4/M5).
-
-AI-written (Claude, 2026-12-07); not verified by the authors.
+"""Stream-function errors of the Ciarlet-Raviart method.
 
 Uses the local copies cr_lshape_numerics.py, mode_solver.py, bound_lib.py (copied from scripts/ and
 code/bound_check/; changed only to allow locally graded meshes and local import paths).

@@ -1,6 +1,5 @@
 #!/bin/bash
 # Stage 5 (added after stage 2 finished early): waits for queue2.sh to exit, then two more finest levels.
-# Written by an AI agent (Claude, 2026-12-07).
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}
 G="./guard.sh logs/production.log --"

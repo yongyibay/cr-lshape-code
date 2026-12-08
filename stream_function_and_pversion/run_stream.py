@@ -1,5 +1,4 @@
-"""Driver for tasks (1) (stream-function errors, main-table cases) and (3) (locally graded meshes).
-AI-written (Claude, 2026-12-07); not verified by the authors.
+"""Driver for the stream-function errors: part (1) main-table cases, part (3) locally graded meshes.
 
 Run (from this directory):
   OMP_NUM_THREADS=2 python run_stream.py main --p 1

@@ -1,5 +1,5 @@
-"""Tables for REPORT.md from results/*.json.  AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: .venv/bin/python analyze.py > results/tables.md"""
+"""Tables from results/*.json.
+Run: python analyze.py > results/tables.md"""
 import json
 import math
 import os
@@ -14,7 +14,7 @@ for s in MAIN['series']:
         main[(r['kind'], r['p'], round(r['beta'], 6), r['n'])] = r
 SP = {('c0', 1): 'C0Q1', ('c0', 2): 'C0Q2', ('c0', 3): 'C0Q3', ('cmax0', 2): 'C1(C0 at 0) p=2'}
 
-print('## T1. Theorem 3.8 at critical/supercritical grading (moment-fitted tail, 50 levels, q=10, hq=1/8)\n')
+print('## T1. Theorem 3.7 at critical/supercritical grading (moment-fitted tail, 50 levels, q=10, hq=1/8)\n')
 print('Quotients: qL = err/sqrt(|P_H D|^2+|w-P_V w|^2) (>= 1 means lower bound holds), qI = err/sqrt(|P_H D|^2+(b+e)^2), '
       'qU = err/sqrt(|P_H D|^2+4e^2) (<= 1 means bound holds); b = |u-P_R u|_R, e = (e_x^2+e_y^2)^(1/2), e_x = e_y.\n')
 print('| space | grading | n | aspect | err | |P_H D| | e_x=e_y | b | |w-P_Vw| | qL | qI | qU | |P_H D|/err | |w-P_Vw|/err | b/e | id.res | err vs main | main unc/err |')

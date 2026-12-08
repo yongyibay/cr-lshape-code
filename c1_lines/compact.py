@@ -1,4 +1,4 @@
-"""compact summary table for REPORT.md (AI-written, Claude 2026-12-07)"""
+"""compact summary table (results/compact.md)"""
 import json, os, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 S = {}

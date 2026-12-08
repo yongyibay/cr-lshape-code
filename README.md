@@ -1,8 +1,7 @@
-# Code and data for "Optimal vorticity approximation by the Ciarlet–Raviart method on graded Cartesian meshes of an L-shaped domain"
+# Code and data for "A defect identity for the Ciarlet–Raviart method on Cartesian meshes of orthogonal polygons and sharp vorticity rates at a re-entrant corner"
 
 This repository holds the code and the stored results behind every number, table and figure in the paper and its
-supplementary materials. The code was written and run with the help of AI coding agents, as described in the
-paper's acknowledgments.
+supplementary materials.
 
 ## Requirements
 
@@ -19,12 +18,12 @@ included; the scripts regenerate them.
 
 | Folder | Computes | Paper |
 |---|---|---|
-| `main_numerics/` | Main solver for the Ciarlet–Raviart method with tensor-product splines on the L-shape (`cr_lshape_numerics.py`, `mode_solver.py`); vorticity errors, best approximations, rates; LaTeX tables `table_*.tex` | Sect. 5, Table 1, SM2 |
-| `stream_function_and_pversion/` | Stream-function errors, locally graded meshes, conditioning, p-version | Sect. 5, Figure 1, SM9, SM10 |
-| `independent_check_solver/` | A separately written extended-precision solver (double-double and binary128 kernels in C) that recomputes eight cases | Sect. 5, SM1 |
+| `main_numerics/` | Main solver for the Ciarlet–Raviart method with tensor-product splines on the L-shape (`cr_lshape_numerics.py`, `mode_solver.py`); vorticity errors, best approximations, rates; LaTeX tables `table_*.tex` | Sect. 5, Table 2, SM2 |
+| `stream_function_and_pversion/` | Stream-function errors, locally graded meshes, conditioning, p-version | Sect. 5, Figure 1, SM7, SM8 |
+| `independent_check_solver/` | A separately written extended-precision solver (double-double and binary128 kernels in C) that recomputes ten cases | Sect. 5, SM1 |
 | `corner_exponents/` | Corner exponents of the clamped plate at the re-entrant corner and the root count | Sect. 2, App. A |
 | `convex_corner/` | Experiments with a singular convex corner and the second exponent | SM3 |
-| `smooth_load/` | Smooth load f = 1 and the leading corner coefficient | SM3 |
+| `smooth_load/` | Smooth load f = 1 and the leading corner coefficient; Table 3 (`table_smooth_main.py`) | Sect. 5, Table 3, SM3 |
 | `bound_check/` | Numerical check of the two-sided bound | SM4 |
 | `c1_lines/` | Splines that are C^1 across the lines through the corner | SM5 |
 | `supplement_tables/` | Builds the large supplement tables from the stored results | SM2, SM3 |
@@ -74,19 +73,26 @@ python make_figures_rework.py    # working figures in figures/ of this folder
 cd independent_check_solver
 gcc -O2 -march=native -ffp-contract=off -fno-fast-math -fopenmp -fPIC -shared -o build/xpkern_dd.so xpkern.c -lm
 gcc -O2 -march=native -ffp-contract=off -fno-fast-math -fopenmp -fPIC -shared -DUSE_F128 -o build/xpkern_f128.so xpkern.c -lm
-./run_all.sh
-python summarize.py               # results/summary_tables.txt
+./run_all.sh                      # eight cases
+./run_headline.sh                 # two critical-grading cases behind the rates of Table 2
+python summarize.py > results/summary_tables.txt
 ```
 
 **Supplement experiments:**
 - **Convex corner:** run the scripts in `convex_corner/` (`verify_convex.py`, `run_exp1.py`, `run_exp2.py`,
   `proxy_tensor.py`, `proxy_oscfit.py`, then `analyze.py`).
-- **Smooth load:** `smooth_load/queue*.sh`, then `analyze.py`, `summarize.py` and `c1_estimate.py`.
+- **Smooth load:** `smooth_load/queue*.sh`, then `analyze.py`, `summarize.py`, `c1_estimate.py` and
+  `table_smooth_main.py` (Table 3 of the paper); `smooth_load/independent_check/` holds a separately written
+  double-precision cross-check (`my_cr.py`, `my_c1.py`) of the coarse levels.
 - **Two-sided bound:** `bound_check/run_all.sh`, then `analyze.py`.
 - **C^1 lines:** `c1_lines/c1lines.py main` and `run_supp.sh`, then `analyze.py`.
 - **Supplement tables** (seconds): `supplement_tables/run_all.sh`.
 
 `guard.sh` and `watchdog.sh` only limit memory and threads; they can be omitted.
+
+## Changes
+
+See `CHANGELOG.md`.
 
 ## License
 

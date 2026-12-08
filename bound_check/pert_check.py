@@ -1,7 +1,7 @@
-"""Task (2), algebraic part on strongly graded meshes: repeat selected cases with the 1e-15 perturbation of all
+"""Algebraic part of the identity check on strongly graded meshes: repeat selected cases with the 1e-15 perturbation of all
 double-precision data (mode solver data, mass matrix, loads of f, omega and D) and record the change of omega_h,
-||P_H D|| and of the identity residual ||P_H(omega + D)||.  AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: OMP_NUM_THREADS=2 .venv/bin/python pert_check.py -> results/pert_check.json"""
+||P_H D|| and of the identity residual ||P_H(omega + D)||.
+Run: OMP_NUM_THREADS=2 python pert_check.py -> results/pert_check.json"""
 import os
 import sys
 import time

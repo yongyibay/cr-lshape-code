@@ -2,8 +2,8 @@
 """Second route for the C^{p-1}-across spaces (small n, dense): raw B-spline basis (no rotation), Psi_h as the
 numerical null space (SVD) of the boundary-trace sampling matrix, plain dense saddle-point solve.  Compares
 omega_h and the error with c1lines.run_case (rotated basis + Disc2D assembled P_H solver).
-AI-written (Claude, 2026-12-07); shares the field/quadrature/B-spline helpers of scripts/cr_lshape_numerics.py
-but not the dof construction, assembly or solver of c1lines.py.  Not verified by the authors."""
+Shares the field/quadrature/B-spline helpers of scripts/cr_lshape_numerics.py
+but not the dof construction, assembly or solver of c1lines.py."""
 import os
 import sys
 

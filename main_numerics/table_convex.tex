@@ -1,6 +1,6 @@
 \begin{table}[tbhp]
 \footnotesize
-\caption{(a) Convex-corner test, $\beta=1.25(p+1)/\sigma$. Columns 3--4: observed local rate, on the disk of radius $1/4$ about $(-1,-1)$, of the error of the tensor-product $L^2$ projection of the added corner term onto the splines on $[-1,0]^2$ (compared with the $L^2$ projection onto $\Vh$ only for $n\le256$), between $n/2$ and $n=2048$ ($C^{p-1}$) or $n=1024$ ($C^0Q_p$); rate of the corresponding term of the bound of \cref{thm:rates}: $\min(\kappa\beta_c,p+1)$, that is, $\kappa=2.74$ for $\beta_c=1$ and $p+1$ for $\beta_c=2$. Columns 5--8: global Ciarlet--Raviart error $\norm{\omega-\omega_h}$ at the largest $n$ computed and the quotient of the errors for $\beta_c=1$ and $\beta_c=2$. (b) $\psi=S_2b$: observed rates $\log_2(e_{n/2}/e_n)$ on uniform meshes, at the threshold $\beta=(p+1)/\lambda_2$ and at $1.25(p+1)/\lambda_2$ (superscript: $n$), and the increase of the disk part $n^{2(p+1)}\norm{\omega-\PV\omega}_{L^2(B)}^2$, $B=\{r<1/4\}$, from $n/2$ to $n$ at the largest $n$; predicted rates $\min(\lambda_2\beta,p+1)$ with $\lambda_2=0.9085$.}\label{tab:supp-convex}
+\caption{(a) Convex-corner test, $\beta=1.25(p+1)/\sigma$. Columns 3--4: observed local rate, on the disk of radius $1/4$ about $(-1,-1)$, of the error of the tensor-product $L^2$ projection of the added corner term onto the splines on $[-1,0]^2$ (compared with the $L^2$ projection onto $\Vh$ only for $n\le256$), between $n/2$ and $n=2048$ ($C^{p-1}$) or $n=1024$ ($C^0Q_p$); rate of the corresponding term of the bound of \cref{thm:rates}: $\min(\kappa\beta_c,p+1)$, that is, $\kappa=2.74$ for $\beta_c=1$ and $p+1$ for $\beta_c=2$. Columns 5--8: global Ciarlet--Raviart error $\norm{\omega-\omega_h}$ at the largest $n$ computed and the quotient of the errors for $\beta_c=1$ and $\beta_c=2$. (b) $\psi=\Sigma_2b$: observed rates $\log_2(e_{n/2}/e_n)$ on uniform meshes, at the threshold $\beta=(p+1)/\lambda_2$ and at $1.25(p+1)/\lambda_2$ (superscript: $n$), and the increase of the disk part $n^{2(p+1)}\norm{\omega-\PV\omega}_{L^2(B)}^2$, $B=\{r<1/4\}$, from $n/2$ to $n$ at the largest $n$; predicted rates $\min(\lambda_2\beta,p+1)$ with $\lambda_2=0.9085$.}\label{tab:supp-convex}
 \centering
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}llrrrrrr@{}}
@@ -15,7 +15,7 @@ $C^{2}$, $C^0$ at $0$ & 3 & 2.90 & 4.01 & 256 & $3.89\mathrm{e}{-4}$ & $5.86\mat
 $C^0Q_2$ & 2 & 2.63 & 3.00 & 128 & $5.39\mathrm{e}{-4}$ & $1.77\mathrm{e}{-4}$ & 3.05 \\
 $C^0Q_3$ & 3 & 2.25 & 4.00 & 64 & $2.04\mathrm{e}{-3}$ & $5.65\mathrm{e}{-4}$ & 3.60 \\
 \midrule
-\multicolumn{8}{@{}l}{(b) $\psi=S_2b$} \\
+\multicolumn{8}{@{}l}{(b) $\psi=\Sigma_2b$} \\
  & & \multicolumn{3}{c}{observed rate} & & \multicolumn{2}{c}{disk part, increase}\\
 \cmidrule(lr){3-5}\cmidrule(lr){7-8}
 space & $p$ & uniform & threshold & $1.25\times$ & $(p+1)/\lambda_2$ & threshold & $1.25\times$\\

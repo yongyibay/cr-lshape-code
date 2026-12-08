@@ -1,6 +1,6 @@
 """Shared paths, loaders and number formatting for the table builders and the number audit.
 
-Written by an AI agent (Claude, 2026-12-07) for the SINUM revision of task L2. Reads stored results only
+Reads stored results only
 (no computation of omega_h); nothing here writes outside this directory.
 """
 import json

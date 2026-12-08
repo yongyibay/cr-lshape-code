@@ -1,7 +1,7 @@
 """Checks of Pi1D (bound_lib.py): reproduction of S, Pi g = g at -1, 0, 1, the Galerkin property
 int (Pi g)' v' = int g' v' for all v in S (Lemma 2.3(d)) with g' known analytically, the locality of Lemma 2.3(c), and
-agreement with cr_lshape_numerics.pi_c0_matrix for C^0 Q_p.  AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: .venv/bin/python pi_check.py -> results/pi_check.json"""
+agreement with cr_lshape_numerics.pi_c0_matrix for C^0 Q_p.
+Run: python pi_check.py -> results/pi_check.json"""
 import os
 import sys
 

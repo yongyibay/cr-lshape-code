@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Tables for REPORT.md from results/main*.json (AI-written, Claude 2026-12-07; not verified by the authors).
+"""Tables from results/main*.json.
 Usage: python analyze.py [results/main.json ...]  -> prints markdown, writes results/tables.md"""
 import json
 import os

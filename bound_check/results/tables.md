@@ -1,4 +1,4 @@
-## T1. Theorem 3.8 at critical/supercritical grading (moment-fitted tail, 50 levels, q=10, hq=1/8)
+## T1. Theorem 3.7 at critical/supercritical grading (moment-fitted tail, 50 levels, q=10, hq=1/8)
 
 Quotients: qL = err/sqrt(|P_H D|^2+|w-P_V w|^2) (>= 1 means lower bound holds), qI = err/sqrt(|P_H D|^2+(b+e)^2), qU = err/sqrt(|P_H D|^2+4e^2) (<= 1 means bound holds); b = |u-P_R u|_R, e = (e_x^2+e_y^2)^(1/2), e_x = e_y.
 

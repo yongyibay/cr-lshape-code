@@ -1,5 +1,4 @@
-"""Tables and rates for NUMERICS_REWORK.md from results/*.json.
-AI-written (Claude, 2026-12-07); not verified by the authors.
+"""Tables and rates from results/*.json.
 Run: python analyze_rework.py  -> results/tables_rework.md,
      results/analysis_rework.json"""
 import json

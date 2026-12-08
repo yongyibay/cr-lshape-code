@@ -1,6 +1,5 @@
 """Collect the key numbers of results/<case>.json into results/summary.json and print markdown tables
-(used for REPORT.md).  Paper values are read from scripts/results_main.json (table source) and
-scripts/results_crosscheck.json."""
+(the comparison tables).  Paper values are read from ../main_numerics/results_main.json."""
 import glob
 import json
 import math
@@ -29,7 +28,7 @@ def digits(a, b):
 
 cases = []
 order = ['a_', 'b_c0p2_super_n16', 'b_c0p2_super_n32', 'c_', 'd_cmax0p3_crit_n32', 'd_cmax0p3_crit_n64',
-         'd_cmax0p3_super_n64', 'e_']
+         'd_cmax0p3_super_n64', 'e_', 'f_', 'g_']
 files = sorted(glob.glob(os.path.join(HERE, 'results', '*.json')))
 files = [f for f in files if not f.endswith(('_mode.json', 'summary.json', 'fields_check.json'))]
 files.sort(key=lambda f: [i for i, o in enumerate(order) if os.path.basename(f).startswith(o)][0])

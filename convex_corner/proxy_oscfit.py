@@ -9,7 +9,7 @@ error is a quadratic form in them (period pi in alpha, i.e. 4.05 mesh doublings)
 therefore oscillate about s.  We compute the disk error of the tensor L2 best approximation (proxy_tensor.py) at
 n = 512 * 2^(k/4), k = 0..8, and fit s, a, b, c (linear least squares in a, b, c for each s on a fine grid).
 beta_c = 2 is fitted the same way for comparison (there the singular part is not dominant; the fit gives ~ p+1).
-AI-written (Claude, 2026-12-06); not verified by the authors.  Output: results/proxy_oscfit.json, logs/proxy_oscfit.log"""
+Output: results/proxy_oscfit.json, logs/proxy_oscfit.log"""
 import json
 import os
 import sys

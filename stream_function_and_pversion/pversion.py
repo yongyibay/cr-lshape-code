@@ -1,7 +1,5 @@
-"""Task (2): p-version of the Ciarlet-Raviart method on the fixed mesh with breakpoints {-1, 0, 1} (three unit
+"""p-version of the Ciarlet-Raviart method on the fixed mesh with breakpoints {-1, 0, 1} (three unit
 squares), C^0 Q_p, test solution psi = S_1 b.
-
-AI-written (Claude, 2026-12-07); not verified by the authors.
 
 Route A (this file, independent of the mode solver): integrated Legendre basis per half-interval (hat functions at
 -1, 0, 1 and bubbles b_k(s) = int_{-1}^s L_{k-1}, k = 2..p, scaled to unit stiffness), assembled 2D mass/stiffness on

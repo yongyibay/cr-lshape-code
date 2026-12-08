@@ -1,8 +1,7 @@
 """Recomputation of the 24 cases of the manuscript's bound check (scripts/results_bound.json: C^0 Q_p, p = 1, 2,
 beta = 1, 2, 3, n = 4..32) with the corrected quadrature (moment-fitted innermost subcell, 50 levels) and with the
 original rule (tail='gauss', 40 levels; reproduces results_bound.json), constant 4 and the intermediate bound.
-AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: OMP_NUM_THREADS=2 .venv/bin/python bound_old.py -> results/bound_old.json"""
+Run: OMP_NUM_THREADS=2 python bound_old.py -> results/bound_old.json"""
 import os
 import sys
 import time

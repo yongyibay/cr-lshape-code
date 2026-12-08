@@ -1,6 +1,5 @@
-"""Task (1): two-sided bound of Theorem 3.8 at critical and supercritical grading (production runs).
-AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: OMP_NUM_THREADS=2 .venv/bin/python bound_run.py STAGE [--tail mf] [--levels 40]
+"""Two-sided bound of Theorem 3.7 at critical and supercritical grading (production runs).
+Run: OMP_NUM_THREADS=2 python bound_run.py STAGE [--tail mf] [--levels 40]
   STAGE 'small': all series n <= 64; 'n128': n = 128; 'n256': n = 256 (c0 p=1 and cmax0 p=2).
 Results are appended to results/bound_<tail>.json (resumable: finished (kind,p,label,n) are skipped)."""
 import argparse

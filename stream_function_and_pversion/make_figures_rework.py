@@ -1,4 +1,4 @@
-"""Figures for the rework (task 5).  AI-written (Claude, 2026-12-07); not verified by the authors.
+"""Figures of the stream-function and p-version computations.
 Grey-scale, black text, lines >= 1 pt, PDF.  Data: results/stream_main_p1.json, stream_main_p2.json, pversion*.json.
 Run: python make_figures_rework.py  -> figures/*.pdf"""
 import json

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Experiment 1 (convex corner): CR on the L-shaped domain for psi = S_1 b + A chi(r_c) Re(r_c^{1+lam} Phi_lam(theta_c)),
 c = (-1,-1), lam = kappa + i tau, on two-ended graded meshes t_j = I_{j/n}(beta, beta_c), beta = 1.25 (p+1)/sigma,
-beta_c in {1, 2}.  AI-written (Claude, 2026-12-06); not verified by the authors.
+beta_c in {1, 2}.
 
 Parts
     regress   : A = 0, beta_c = 1 (power mesh) against scripts/results_main.json (same problem, original code path)

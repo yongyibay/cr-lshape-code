@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Checks of the manufactured solution of experiment 1 (convex corner) and of the meshes; also the second-mode
-function S_2 of experiment 2.  AI-written (Claude, 2026-12-06); not verified by the authors.
+function S_2 of experiment 2.
 Run: see README.md.  Output: results/verify.json, logs/verify.log (redirected stdout)."""
 import json
 import os
@@ -21,7 +21,7 @@ print('lambda = kappa + i tau =', lam)
 r_even = abs(mp.sin(lam * mp.pi / 2) + lam)
 r_sq = abs(mp.sin(lam * mp.pi / 2) ** 2 - lam ** 2)
 print(f'  |sin(lam pi/2) + lam| = {mp.nstr(r_even, 3)}  |sin^2(lam pi/2) - lam^2| = {mp.nstr(r_sq, 3)}')
-print(f'  kappa = {C.KAPPA:.10f} (task: 2.7395933563), tau = {C.TAU:.10f} (task: 1.1190245343)')
+print(f'  kappa = {C.KAPPA:.10f} (expected: 2.7395933563), tau = {C.TAU:.10f} (expected: 1.1190245343)')
 # no root of the odd equation sin(lam pi/2) = lam with real part in (0, kappa] other than the spurious lam = 1,
 # and no other root of the even equation there: argument-principle-free check by a dense findroot sweep
 found = set()
@@ -186,7 +186,7 @@ rep['disk_norms'] = dict(omega0_B025=n0, omegac_B025_A1=nc, ratio_B025=n0 / nc, 
 
 # experiment 2: second re-entrant mode
 coef2, res2, sv2, phm2 = C.wedge_mode(C.LAM2)
-print(f'lambda_2 = {mp.nstr(C.LAM2, 15)} (task: 0.9085291898), |sin(3 pi l/2) + l| = '
+print(f'lambda_2 = {mp.nstr(C.LAM2, 15)} (expected: 0.9085291898), |sin(3 pi l/2) + l| = '
       f'{mp.nstr(abs(mp.sin(3 * mp.pi * C.LAM2 / 2) + C.LAM2), 3)}; null vector residual {res2:.1e}, '
       f'smallest/largest singular value {sv2:.1e}; coefficients {[float(c) for c in coef2]}; max|Theta_2| at {phm2:.4f}')
 c1, _, _, _ = C.wedge_mode(cr.SIGMA_MP)

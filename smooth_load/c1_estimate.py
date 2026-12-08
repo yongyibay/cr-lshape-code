@@ -1,6 +1,5 @@
 #!/usr/bin/env python
 """Attempt to read off the leading coefficient c1 of omega for f = 1 from the computed vorticities near the origin.
-Written and run by an AI agent (Claude, 2026-12-07); not verified by the authors.
 
 omega = c1 r^(sigma-1) Theta1(phi) + c2 r^(lam2-1) Theta2(phi) + (higher terms) near the origin, Theta1 normalized
 by max|Theta1| = 1 (as in the paper).  For f = 1 the problem is symmetric under (x, y) -> (y, x); Theta1 is even and

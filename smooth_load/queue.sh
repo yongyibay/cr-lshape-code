@@ -2,7 +2,6 @@
 # Production queue of the smooth-load test, one Python process per series, sequential (one heavy process at a time).
 # Phase 1: all series up to the cheap levels; phase 2: the finest levels in priority order.
 # run_series.py resumes: levels already in results/<series>.json are skipped (the pilot levels are kept).
-# Written by an AI agent (Claude, 2026-12-07).
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}
 G="./guard.sh logs/production.log --"

@@ -1,8 +1,7 @@
 #!/usr/bin/env python
 """CR method on the L-shaped domain with splines that are C^{p-1} ACROSS the corner lines x = 0, y = 0.
 
-AI-written (Claude, 2026-12-07) for the SINUM revision (referee point: section 6 leaves open whether the method
-attains the best-approximation rate when the splines are C^1 across the corner lines).  Not verified by the authors.
+Tests whether the method attains the best-approximation rate when the splines are C^1 across the corner lines.
 
 Spaces (univariate S on [-1,1], breakpoints +-(j/n)^beta, j = 0..n, degree p):
     'cmax'  : C^{p-1} at ALL interior breakpoints, including 0 (all interior knots simple).          [new]

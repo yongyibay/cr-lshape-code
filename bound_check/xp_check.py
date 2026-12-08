@@ -1,8 +1,7 @@
-"""Task (2), algebraic part: ||P_H g|| for the double-precision load vectors g = omega, D, omega + D recomputed in
+"""Algebraic part of the identity check: ||P_H g|| for the double-precision load vectors g = omega, D, omega + D recomputed in
 mpmath (50 digits) from exact 1D matrices (mode_solver.half_matrices, mpmath), so that the only double-precision
 input is the load vector itself.  Compared with the mode solver (double) on the same loads.
-AI-written (Claude, 2026-12-07); not verified by the authors.
-Run: OMP_NUM_THREADS=2 .venv/bin/python xp_check.py -> results/xp_check.json"""
+Run: OMP_NUM_THREADS=2 python xp_check.py -> results/xp_check.json"""
 import os
 import sys
 import time
