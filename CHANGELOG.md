@@ -15,6 +15,7 @@ Cartesian meshes". No numerical result of v1.1 changed.
   graded meshes, with the verification of the fields, the tables of SM8 and the figure `figures/log_diagnostic.pdf`.
 - `main_numerics/make_table_errors.py` (new) writes Table 2 (`--disk`: `table_rework_errors_disk.tex`, with the rate of
   the error over r < 1/4) from the stored results.
+- Author name written as in the paper, Kathleen A. Yearick (`LICENSE`, `.zenodo.json`).
 - README files, `.zenodo.json` and docstrings updated to the revised paper; the p-version
   (`stream_function_and_pversion/pversion.py`) is not reported in this version of the paper.
 
