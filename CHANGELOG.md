@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.2 (2026-12-09)
+
+Matches the revised paper "Full-order convergence of the Ciarlet–Raviart vorticity at a re-entrant corner on graded
+Cartesian meshes". No numerical result of v1.1 changed.
+
+- `independent_check_solver/`: ten further reference cases at strong grading (h–r: C^0Q_1, beta = 2/sigma, n = 256,
+  and beta = 1.25 * 2/sigma, n = 128, 256; C^0Q_2, beta = 3/sigma, n = 128, and beta = 1.25 * 3/sigma, n = 64, 128;
+  C^0Q_3, beta = 4/sigma and 1.25 * 4/sigma, n = 32, 64), so that all twelve errors entering the strong-grading rates
+  of Table 2 are recomputed (`run_endpoints.sh`, `run_endpoints_half.sh`, `run_endpoints_last.sh`);
+  `disk_check.py` compares the disk parts r < 1/4 of the two solutions
+  (`results/disk_check.json`); `summarize.py` and `results/summary_tables.txt` cover all 20 cases.
+- `cutoff_benchmark/` (new): exact solution chi(r) Sigma_1 with a smooth load (SM8), on power meshes and on locally
+  graded meshes, with the verification of the fields, the tables of SM8 and the figure `figures/log_diagnostic.pdf`.
+- `main_numerics/make_table_errors.py` (new) writes Table 2 (`--disk`: `table_rework_errors_disk.tex`, with the rate of
+  the error over r < 1/4) from the stored results.
+- README files, `.zenodo.json` and docstrings updated to the revised paper; the p-version
+  (`stream_function_and_pversion/pversion.py`) is not reported in this version of the paper.
+
 ## v1.1 (2026-12-08)
 
 Matches the revised paper "A defect identity for the Ciarlet–Raviart method on Cartesian meshes of orthogonal

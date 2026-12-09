@@ -1,0 +1,230 @@
+{
+ "diag_their": {
+  "cond_AGamma_scaled": 2.945475491902124,
+  "check_QGamma_orth": 1.976489087434381e-37,
+  "leak_outside_V": 0.0,
+  "lowmem": true,
+  "cond_G_scaled": 9167993836.431046,
+  "orth_PH_omegah_rel": NaN,
+  "omega_f_over_omega_h": 2.1641668157101646
+ },
+ "half1d": {
+  "m": 255,
+  "dps": 53,
+  "check_orth": 2.0619962118875338e-52,
+  "check_eig": 3.876357029519729e-33,
+  "check_harm": 9.091812349031508e-32
+ },
+ "err_their_code": 3.9709757625439993e-05,
+ "best_their_code": 3.672438555344945e-05,
+ "norm_omega_their_code": 1.991634311111563,
+ "nV": 197633,
+ "nB": 2048,
+ "aspect_max": 17242385658.75921,
+ "h_min": 2.4529061747403163e-12,
+ "diag_my": {
+  "cond_AGamma_scaled": 2.945475491902124,
+  "check_QGamma_orth": 1.976489087434381e-37,
+  "leak_outside_V": 0.0,
+  "lowmem": true,
+  "cond_G_scaled": 9167993836.431046,
+  "orth_PH_omegah_rel": NaN,
+  "omega_f_over_omega_h": 2.164166815710164
+ },
+ "pert_meta": [
+  {
+   "delta": 1e-15,
+   "seed": 1000,
+   "cond_G": 9168000872.693844
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1001,
+   "cond_G": 9167997261.817497
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1002,
+   "cond_G": 9168000719.683676
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1003,
+   "cond_G": 9167997244.199644
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1004,
+   "cond_G": 9168001210.37887
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1005,
+   "cond_G": 9168000179.11815
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1006,
+   "cond_G": 9168000071.221249
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1007,
+   "cond_G": 9168000875.722162
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1008,
+   "cond_G": 9168001515.886608
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1009,
+   "cond_G": 9167991105.002825
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1000,
+   "cond_G": 9168000884.562012
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1001,
+   "cond_G": 9168000484.111889
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1002,
+   "cond_G": 9167999724.759806
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1003,
+   "cond_G": 9167999589.436981
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1004,
+   "cond_G": 9167999421.652924
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1005,
+   "cond_G": 9168006014.83715
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1006,
+   "cond_G": 9168000340.627481
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1007,
+   "cond_G": 9167998300.182272
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1008,
+   "cond_G": 9168000321.538214
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1009,
+   "cond_G": 9168000074.934683
+  }
+ ],
+ "group_meta": [
+  {
+   "group": "load",
+   "seed": 5000,
+   "cond_G": 9167993836.431046
+  },
+  {
+   "group": "load",
+   "seed": 5001,
+   "cond_G": 9167993836.431046
+  },
+  {
+   "group": "load",
+   "seed": 5002,
+   "cond_G": 9167993836.431046
+  },
+  {
+   "group": "mass",
+   "seed": 5000,
+   "cond_G": 9168006736.377888
+  },
+  {
+   "group": "mass",
+   "seed": 5001,
+   "cond_G": 9168002176.388033
+  },
+  {
+   "group": "mass",
+   "seed": 5002,
+   "cond_G": 9168005398.3278
+  },
+  {
+   "group": "gamma",
+   "seed": 5000,
+   "cond_G": 9168001089.501698
+  },
+  {
+   "group": "gamma",
+   "seed": 5001,
+   "cond_G": 9168006813.524141
+  },
+  {
+   "group": "gamma",
+   "seed": 5002,
+   "cond_G": 9167996985.598213
+  },
+  {
+   "group": "DQ",
+   "seed": 5000,
+   "cond_G": 9168007467.173628
+  },
+  {
+   "group": "DQ",
+   "seed": 5001,
+   "cond_G": 9168000269.438272
+  },
+  {
+   "group": "DQ",
+   "seed": 5002,
+   "cond_G": 9168000204.03667
+  },
+  {
+   "group": "couplings",
+   "seed": 5000,
+   "cond_G": 9168001076.052622
+  },
+  {
+   "group": "couplings",
+   "seed": 5001,
+   "cond_G": 9168000373.552366
+  },
+  {
+   "group": "couplings",
+   "seed": 5002,
+   "cond_G": 9168006995.665102
+  },
+  {
+   "group": "atoms",
+   "seed": 5000,
+   "cond_G": 9167994916.868853
+  },
+  {
+   "group": "atoms",
+   "seed": 5001,
+   "cond_G": 9168000574.342356
+  },
+  {
+   "group": "atoms",
+   "seed": 5002,
+   "cond_G": 9167998777.795258
+  }
+ ],
+ "sec": 3215.857070207596,
+ "maxrss_MB": 2147.1640625
+}

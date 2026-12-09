@@ -1,0 +1,98 @@
+{
+ "g_c0p1_crit_n128": {
+  "err_disk_ref": 0.0005782171889392619,
+  "err_disk_mode": 0.0005782171889566792,
+  "best_disk_ref": 0.0001244119064026021,
+  "dev_disk": 3.0599022111248708e-12,
+  "dev_disk_over_err_disk": 5.291959958399462e-09,
+  "rel_change_err_disk": 3.0122373656968906e-11
+ },
+ "f_c0p2_crit_n64": {
+  "err_disk_ref": 3.141699507757754e-05,
+  "err_disk_mode": 3.141699507969068e-05,
+  "best_disk_ref": 2.8899262951450912e-05,
+  "dev_disk": 1.4634692917850028e-11,
+  "dev_disk_over_err_disk": 4.658208998573157e-07,
+  "rel_change_err_disk": 6.726117218639727e-11
+ },
+ "n_c0p1_super_n128": {
+  "err_disk_ref": 0.0008811566941241445,
+  "err_disk_mode": 0.0008811566941309412,
+  "best_disk_ref": 8.51327847040539e-05,
+  "dev_disk": 8.418053269057654e-12,
+  "dev_disk_over_err_disk": 9.55341237851579e-09,
+  "rel_change_err_disk": 7.713446478268254e-12
+ },
+ "o_c0p2_super_n64": {
+  "err_disk_ref": 3.171677360130014e-05,
+  "err_disk_mode": 3.171677374237311e-05,
+  "best_disk_ref": 2.679442407011974e-05,
+  "dev_disk": 1.5113454900283902e-10,
+  "dev_disk_over_err_disk": 4.765129987769112e-06,
+  "rel_change_err_disk": 4.447897923677445e-09
+ },
+ "q_c0p3_crit_n32": {
+  "err_disk_ref": 2.2060004067451463e-05,
+  "err_disk_mode": 2.206000335990304e-05,
+  "best_disk_ref": 1.535976125628788e-05,
+  "dev_disk": 6.453259463414113e-11,
+  "dev_disk_over_err_disk": 2.925321066887565e-06,
+  "rel_change_err_disk": -3.2073812013187025e-08
+ },
+ "r_c0p3_super_n32": {
+  "err_disk_ref": 2.5938943543351687e-05,
+  "err_disk_mode": 2.5938943675499744e-05,
+  "best_disk_ref": 1.6939764731795177e-05,
+  "dev_disk": 1.231072755817226e-10,
+  "dev_disk_over_err_disk": 4.746040461361649e-06,
+  "rel_change_err_disk": 5.094581285141254e-09
+ },
+ "j_c0p3_crit_n64": {
+  "err_disk_ref": 1.6375298050646708e-06,
+  "err_disk_mode": 1.6375362126076899e-06,
+  "best_disk_ref": 1.0984836841315688e-06,
+  "dev_disk": 5.966683236182007e-10,
+  "dev_disk_over_err_disk": 0.00036437097008725075,
+  "rel_change_err_disk": 3.912932148956502e-06
+ },
+ "i_c0p3_super_n64": {
+  "err_disk_ref": 1.7119310699259586e-06,
+  "err_disk_mode": 1.711933671891378e-06,
+  "best_disk_ref": 1.0577003655423804e-06,
+  "dev_disk": 2.7194806029300028e-09,
+  "dev_disk_over_err_disk": 0.001588545620033417,
+  "rel_change_err_disk": 1.519900809720432e-06
+ },
+ "k_c0p1_crit_n256": {
+  "err_disk_ref": 0.00014524108243282234,
+  "err_disk_mode": 0.00014524108238877923,
+  "best_disk_ref": 3.339180262682728e-05,
+  "dev_disk": 1.1333248727655747e-11,
+  "dev_disk_over_err_disk": 7.803059945451495e-08,
+  "rel_change_err_disk": -3.0324141375344474e-10
+ },
+ "h_c0p2_crit_n128": {
+  "err_disk_ref": 4.314521804082642e-06,
+  "err_disk_mode": 4.314521242068634e-06,
+  "best_disk_ref": 4.0950113474721255e-06,
+  "dev_disk": 1.5819535336756097e-10,
+  "dev_disk_over_err_disk": 3.6665790683423516e-05,
+  "rel_change_err_disk": -1.3026101938618084e-07
+ },
+ "m_c0p1_super_n256": {
+  "err_disk_ref": 0.00022064224050071034,
+  "err_disk_mode": 0.00022064224055620276,
+  "best_disk_ref": 2.1308645696804753e-05,
+  "dev_disk": 6.462702316677188e-11,
+  "dev_disk_over_err_disk": 2.929041285118922e-07,
+  "rel_change_err_disk": 2.5150407062943817e-10
+ },
+ "l_c0p2_super_n128": {
+  "err_disk_ref": 3.6087451015497276e-06,
+  "err_disk_mode": 3.60874407879859e-06,
+  "best_disk_ref": 3.4345380475747025e-06,
+  "dev_disk": 1.0502705326411035e-09,
+  "dev_disk_over_err_disk": 0.0002910348342946358,
+  "rel_change_err_disk": -2.834090823014576e-07
+ }
+}

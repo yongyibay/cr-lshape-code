@@ -1,0 +1,230 @@
+{
+ "diag_their": {
+  "cond_AGamma_scaled": 2.9631983209274324,
+  "check_QGamma_orth": 8.525208589447154e-40,
+  "leak_outside_V": 0.0,
+  "lowmem": true,
+  "cond_G_scaled": 622059179243.4368,
+  "orth_PH_omegah_rel": NaN,
+  "omega_f_over_omega_h": 2.1641648695583204
+ },
+ "half1d": {
+  "m": 255,
+  "dps": 59,
+  "check_orth": 1.7673363389125642e-58,
+  "check_eig": 1.5035384524321886e-33,
+  "check_harm": 1.0890381409637683e-32
+ },
+ "err_their_code": 7.592049437798011e-05,
+ "best_their_code": 6.881352710642666e-05,
+ "norm_omega_their_code": 1.991634311111563,
+ "nV": 197633,
+ "nB": 2048,
+ "aspect_max": 17130110724677.496,
+ "h_min": 3.069737012335112e-15,
+ "diag_my": {
+  "cond_AGamma_scaled": 2.9631983209274324,
+  "check_QGamma_orth": 8.525208589447154e-40,
+  "leak_outside_V": 0.0,
+  "lowmem": true,
+  "cond_G_scaled": 622059179243.4368,
+  "orth_PH_omegah_rel": NaN,
+  "omega_f_over_omega_h": 2.16416486955832
+ },
+ "pert_meta": [
+  {
+   "delta": 1e-15,
+   "seed": 1000,
+   "cond_G": 621994254385.4939
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1001,
+   "cond_G": 622056944624.1781
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1002,
+   "cond_G": 622061427279.5657
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1003,
+   "cond_G": 622060807926.323
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1004,
+   "cond_G": 622059390480.6338
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1005,
+   "cond_G": 622059350895.3624
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1006,
+   "cond_G": 622060245657.158
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1007,
+   "cond_G": 622057275777.879
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1008,
+   "cond_G": 622031211507.0228
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1009,
+   "cond_G": 622064584820.3674
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1000,
+   "cond_G": 622079027974.6007
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1001,
+   "cond_G": 622060734511.6183
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1002,
+   "cond_G": 622057816627.5259
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1003,
+   "cond_G": 622061178765.0023
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1004,
+   "cond_G": 622052660047.6569
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1005,
+   "cond_G": 622059639967.288
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1006,
+   "cond_G": 622061520889.874
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1007,
+   "cond_G": 622060461931.269
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1008,
+   "cond_G": 622044544801.8553
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1009,
+   "cond_G": 622060476604.363
+  }
+ ],
+ "group_meta": [
+  {
+   "group": "load",
+   "seed": 5000,
+   "cond_G": 622059179243.4368
+  },
+  {
+   "group": "load",
+   "seed": 5001,
+   "cond_G": 622059179243.4368
+  },
+  {
+   "group": "load",
+   "seed": 5002,
+   "cond_G": 622059179243.4368
+  },
+  {
+   "group": "mass",
+   "seed": 5000,
+   "cond_G": 622052322732.2886
+  },
+  {
+   "group": "mass",
+   "seed": 5001,
+   "cond_G": 622019520278.1774
+  },
+  {
+   "group": "mass",
+   "seed": 5002,
+   "cond_G": 622059548904.7146
+  },
+  {
+   "group": "gamma",
+   "seed": 5000,
+   "cond_G": 622087386082.5876
+  },
+  {
+   "group": "gamma",
+   "seed": 5001,
+   "cond_G": 622058196257.0459
+  },
+  {
+   "group": "gamma",
+   "seed": 5002,
+   "cond_G": 622018806767.6353
+  },
+  {
+   "group": "DQ",
+   "seed": 5000,
+   "cond_G": 622058775971.207
+  },
+  {
+   "group": "DQ",
+   "seed": 5001,
+   "cond_G": 622098523790.1775
+  },
+  {
+   "group": "DQ",
+   "seed": 5002,
+   "cond_G": 621979678189.1772
+  },
+  {
+   "group": "couplings",
+   "seed": 5000,
+   "cond_G": 622051829389.1935
+  },
+  {
+   "group": "couplings",
+   "seed": 5001,
+   "cond_G": 622045736222.0752
+  },
+  {
+   "group": "couplings",
+   "seed": 5002,
+   "cond_G": 622022353112.9539
+  },
+  {
+   "group": "atoms",
+   "seed": 5000,
+   "cond_G": 622046476067.4869
+  },
+  {
+   "group": "atoms",
+   "seed": 5001,
+   "cond_G": 622057549276.7205
+  },
+  {
+   "group": "atoms",
+   "seed": 5002,
+   "cond_G": 622060218427.1644
+  }
+ ],
+ "sec": 2805.9462292194366,
+ "maxrss_MB": 2203.3671875
+}

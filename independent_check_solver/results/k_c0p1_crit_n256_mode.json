@@ -1,0 +1,230 @@
+{
+ "diag_their": {
+  "cond_AGamma_scaled": 2.905466366156068,
+  "check_QGamma_orth": 6.632801502511633e-37,
+  "leak_outside_V": 0.0,
+  "lowmem": true,
+  "cond_G_scaled": 73735004.41810176,
+  "orth_PH_omegah_rel": NaN,
+  "omega_f_over_omega_h": 2.16369144207223
+ },
+ "half1d": {
+  "m": 255,
+  "dps": 47,
+  "check_orth": 2.1895288505075267e-46,
+  "check_eig": 1.3512111712942452e-33,
+  "check_harm": 2.963641229811439e-33
+ },
+ "err_their_code": 0.0005252874956162267,
+ "best_their_code": 0.00038986810400308536,
+ "norm_omega_their_code": 1.9916343111115629,
+ "nV": 197633,
+ "nB": 2048,
+ "aspect_max": 10011381.853824029,
+ "h_min": 1.4257474984608547e-09,
+ "diag_my": {
+  "cond_AGamma_scaled": 2.905466366156068,
+  "check_QGamma_orth": 6.632801502511633e-37,
+  "leak_outside_V": 0.0,
+  "lowmem": true,
+  "cond_G_scaled": 73735004.41810176,
+  "orth_PH_omegah_rel": NaN,
+  "omega_f_over_omega_h": 2.1636914420722295
+ },
+ "pert_meta": [
+  {
+   "delta": 1e-15,
+   "seed": 1000,
+   "cond_G": 73735004.38923302
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1001,
+   "cond_G": 73735004.43190296
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1002,
+   "cond_G": 73735004.38254409
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1003,
+   "cond_G": 73735004.51882583
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1004,
+   "cond_G": 73735004.3868282
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1005,
+   "cond_G": 73735004.56171772
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1006,
+   "cond_G": 73735004.37887144
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1007,
+   "cond_G": 73735004.44262752
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1008,
+   "cond_G": 73735004.38658473
+  },
+  {
+   "delta": 1e-15,
+   "seed": 1009,
+   "cond_G": 73735004.41196528
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1000,
+   "cond_G": 73735004.41764048
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1001,
+   "cond_G": 73735004.44297063
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1002,
+   "cond_G": 73735004.17921518
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1003,
+   "cond_G": 73735004.3968968
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1004,
+   "cond_G": 73735004.42396636
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1005,
+   "cond_G": 73735004.46409601
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1006,
+   "cond_G": 73735004.55452496
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1007,
+   "cond_G": 73735004.44317995
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1008,
+   "cond_G": 73735004.45376498
+  },
+  {
+   "delta": 1e-13,
+   "seed": 1009,
+   "cond_G": 73735004.45765136
+  }
+ ],
+ "group_meta": [
+  {
+   "group": "load",
+   "seed": 5000,
+   "cond_G": 73735004.41810176
+  },
+  {
+   "group": "load",
+   "seed": 5001,
+   "cond_G": 73735004.41810176
+  },
+  {
+   "group": "load",
+   "seed": 5002,
+   "cond_G": 73735004.41810176
+  },
+  {
+   "group": "mass",
+   "seed": 5000,
+   "cond_G": 73735004.1161469
+  },
+  {
+   "group": "mass",
+   "seed": 5001,
+   "cond_G": 73735004.40439667
+  },
+  {
+   "group": "mass",
+   "seed": 5002,
+   "cond_G": 73735004.5033316
+  },
+  {
+   "group": "gamma",
+   "seed": 5000,
+   "cond_G": 73735004.21196319
+  },
+  {
+   "group": "gamma",
+   "seed": 5001,
+   "cond_G": 73735004.42575416
+  },
+  {
+   "group": "gamma",
+   "seed": 5002,
+   "cond_G": 73735004.4304599
+  },
+  {
+   "group": "DQ",
+   "seed": 5000,
+   "cond_G": 73735004.42454432
+  },
+  {
+   "group": "DQ",
+   "seed": 5001,
+   "cond_G": 73735004.18360588
+  },
+  {
+   "group": "DQ",
+   "seed": 5002,
+   "cond_G": 73735004.39824913
+  },
+  {
+   "group": "couplings",
+   "seed": 5000,
+   "cond_G": 73735004.39135753
+  },
+  {
+   "group": "couplings",
+   "seed": 5001,
+   "cond_G": 73735004.39632137
+  },
+  {
+   "group": "couplings",
+   "seed": 5002,
+   "cond_G": 73735004.3948743
+  },
+  {
+   "group": "atoms",
+   "seed": 5000,
+   "cond_G": 73735004.79959379
+  },
+  {
+   "group": "atoms",
+   "seed": 5001,
+   "cond_G": 73735004.3606792
+  },
+  {
+   "group": "atoms",
+   "seed": 5002,
+   "cond_G": 73735004.39378174
+  }
+ ],
+ "sec": 3234.936307668686,
+ "maxrss_MB": 2233.71875
+}

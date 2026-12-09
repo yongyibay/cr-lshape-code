@@ -28,9 +28,9 @@ def digits(a, b):
 
 cases = []
 order = ['a_', 'b_c0p2_super_n16', 'b_c0p2_super_n32', 'c_', 'd_cmax0p3_crit_n32', 'd_cmax0p3_crit_n64',
-         'd_cmax0p3_super_n64', 'e_', 'f_', 'g_']
+         'd_cmax0p3_super_n64', 'e_', 'f_', 'g_', 'h_', 'i_', 'j_', 'k_', 'l_', 'm_', 'n_', 'o_', 'q_', 'r_']
 files = sorted(glob.glob(os.path.join(HERE, 'results', '*.json')))
-files = [f for f in files if not f.endswith(('_mode.json', 'summary.json', 'fields_check.json'))]
+files = [f for f in files if not f.endswith(('_mode.json', 'summary.json', 'fields_check.json', 'disk_check.json'))]
 files.sort(key=lambda f: [i for i, o in enumerate(order) if os.path.basename(f).startswith(o)][0])
 for fn in files:
     d = json.load(open(fn))

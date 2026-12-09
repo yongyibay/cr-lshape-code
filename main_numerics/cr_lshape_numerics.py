@@ -44,14 +44,23 @@ Parts (first argument)
     quadcheck  : quadrature convergence on a few cases
     crosscheck : mode solver against the assembled P_H solver and the plain saddle-point LU solve
     main       : convergence study (all spaces, p, beta, n of the plan); results_main.json
-    bound      : check of the bound ||omega-omega_h||^2 <= ||P_H D||^2 + 5(||(I-Pi_x)u||_R^2 + ||(I-Pi_y)u||_R^2)
-                 and of ||P_H D|| <= ||omega-omega_h|| on C^0 Q_p, p = 1, 2, beta = 1, 2, 3, n <= 32
+    bound      : SUPERSEDED, kept for the record only; not part of the reproduction of the paper.  Checks an earlier,
+                 weaker form of the upper bound, with coefficient 5,
+                     ||omega-omega_h||^2 <= ||P_H D||^2 + 5(||(I-Pi_x)u||_R^2 + ||(I-Pi_y)u||_R^2),
+                 and ||P_H D|| <= ||omega-omega_h|| on C^0 Q_p, p = 1, 2, beta = 1, 2, 3, n <= 32 (24 cases;
+                 results_bound.json).  The paper's Theorem 3.7 has coefficient 4.  The authoritative check
+                 of Theorem 3.7 (Sect. 5 "Further checks", SM4) is ../bound_check/ (bound_lib.py, coefficient 4); its
+                 bound_old.py recomputes these 24 cases with coefficient 4, with this quadrature (agreeing with
+                 results_bound.json to 5e-13 relative) and with the corrected quadrature of bound_lib.py.  With
+                 coefficient 4 the stored cases also satisfy the upper bound: max ||omega-omega_h|| / (right side)^(1/2)
+                 = 0.294 (squared ratio 0.086), attained at p = 2, beta = 3, n = 4.
 Run
     OMP_NUM_THREADS=2 python \
         main_numerics/cr_lshape_numerics.py main [--only c0:2] [--nvmax 230000]
-    Runs used for the report: verify, quadcheck, crosscheck, bound, main (n <= 128), then
+    Runs behind the paper's results: verify, quadcheck, crosscheck, main (n <= 128), then
         main --resume --extend --nmax 256 --only c0:1,cmax0:2,cmax0:3   (adds n = 256 to those series)
     Afterwards: analyze.py (tables, critical-case fits) and make_figures.py (PDF figures, LaTeX table).
+    The superseded part bound was also run (results_bound.json); for the bound use ../bound_check/.
 Outputs go to the directory of this script (results_<part>.json); logs are the redirected stdout.
 """
 import argparse
@@ -765,7 +774,9 @@ def part_quadcheck(args):
 
 
 def part_bound(args):
-    """bound (8): ||omega-omega_h||^2 <= ||P_H D||^2 + 5 (||(I-Pi_x)u||_R^2 + ||(I-Pi_y)u||_R^2), and
+    """Superseded check, kept for the record (see the module docstring; use ../bound_check/ for Theorem 3.7).
+    Earlier, weaker form of the upper bound with coefficient 5 (the paper's Theorem 3.7 has 4):
+    ||omega-omega_h||^2 <= ||P_H D||^2 + 5 (||(I-Pi_x)u||_R^2 + ||(I-Pi_y)u||_R^2), and
     ||P_H D|| <= ||omega - omega_h||; also the identity P_H omega = -P_H D.  C^0 Q_p only."""
     out = os.path.join(HERE, 'results_bound.json')
     rows = []

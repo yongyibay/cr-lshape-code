@@ -1,4 +1,4 @@
-# smooth_load: smooth-load test f = 1 (Sect. 5 Table tab:smooth, SM3; layout and commands)
+# smooth_load: smooth-load test f = 1 (Sect. 5 "Smooth loads", SM3; layout and commands)
 
 ## Files
 
@@ -11,7 +11,7 @@
 | `c1_estimate.py` | plateau reading of c1 from ω_h near the origin; `results/c1_estimate.json`, `logs/c1_estimate.log` |
 | `guard.sh` | runs one command with OMP/OPENBLAS/MKL_NUM_THREADS=2, appends stdout+stderr to the log, kills it above 2.9 GB RSS, logs the peak RSS |
 | `queue.sh`, `queue2.sh`, `queue5.sh` | the production queues as run (see order below); `queue3.sh`, `queue4.sh` were stopped while still waiting, before they started any run |
-| `table_smooth_main.py` | writes `table_smooth_main.tex` (Table tab:smooth of Sect. 5) from `results/analysis_c0_p2_crit_bc{1,2}.json` |
+| `table_smooth_main.py` | writes `table_smooth_main.tex` (a main-text table in an earlier version; its convex-corner share at n = 64 is quoted in Sect. 5) from `results/analysis_c0_p2_crit_bc{1,2}.json` |
 | `independent_check/` | independently written double-precision CR solver `my_cr.py` (cross-check of d_n on coarse levels) and c1 check `my_c1.py`, with their outputs `my_*.json` |
 | `results/assembled_crosscheck.json` | mode solver against the assembled double-precision CR solver (uniform and mildly graded meshes) |
 | `logs/production.log` | stdout of every run, with the GUARD peak-RSS lines; `logs/pilot_firstrun.log` the pilot |
