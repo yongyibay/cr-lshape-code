@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Cutoff-singularity benchmark psi = chi(r) S_1 (cutoff_fields.py) on the locally graded meshes of SM7.2
-(supplement, eq. sm-eq:local): on each half-interval t_j = t(j/n), t(s) = c_* s^beta for s <= s*, linear beyond,
+(supplement, eq. (SM7.1)): on each half-interval t_j = t(j/n), t(s) = c_* s^beta for s <= s*, linear beyond,
 s* = beta t* / (1 - t* + beta t*), c_* = t* (s*)^(-beta), here t* = 1/4.
 
 The meshes are built exactly as for the stream-function study (../stream_function_and_pversion/run_stream.py, stage
@@ -12,7 +12,7 @@ replaces cr.fields and cr.u_ext as in run_cutoff.py.  Nothing outside this folde
 
 Parts
     check     : breakpoints of cr.breakpoints(n, ('local', beta, 1/4)) against an independent evaluation of
-                sm-eq:local (C^1 at s*, t(s*) = t*, largest cell (1 - t* + beta t*)/n); the imported module sees the
+                eq. (SM7.1) (C^1 at s*, t(s*) = t*, largest cell (1 - t* + beta t*)/n); the imported module sees the
                 cutoff fields; one power-mesh run of results_cutoff.json reproduced with this module
                 -> results_verify_local.json
     quad      : production rule run_cutoff.PROD_QUAD (q = 10, levels = 40, hq = 1/32) against refined rules on
@@ -59,7 +59,7 @@ def md5(path):
 def meta():
     m = cr.meta()
     m.update(solution='psi = chi(r) S_1 (cutoff singularity)', r1=cf.R1, r2=cf.R2, t_cut=cf.T_CUT,
-             mesh='locally graded (SM7.2, sm-eq:local)', tstar=TSTAR, quadrature=PROD_QUAD,
+             mesh='locally graded (SM7.2, eq. (SM7.1))', tstar=TSTAR, quadrature=PROD_QUAD,
              module_cr=os.path.abspath(cr.__file__), md5_cr=md5(cr.__file__),
              module_mode_solver=os.path.abspath(msol.__file__), md5_mode_solver=md5(msol.__file__))
     return m
@@ -78,7 +78,7 @@ def aspect_from_bp(bp):
 
 
 def t_local_ref(s, beta, ts):
-    """sm-eq:local evaluated independently (no shared code with mode_solver.half_bp)"""
+    """eq. (SM7.1) evaluated independently (no shared code with mode_solver.half_bp)"""
     ss = beta * ts / (1 - ts + beta * ts)
     cs = ts * ss ** (-beta)
     return np.array([cs * x ** beta if x <= ss else ts + (1 - ts) / (1 - ss) * (x - ss) for x in s]), ss, cs

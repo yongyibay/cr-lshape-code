@@ -1,8 +1,9 @@
 #!/usr/bin/env python
 """Figures and LaTeX table from results_main.json (written by cr_lshape_numerics.py main).
 
-Run: python main_numerics/make_figures.py
-Outputs: ../../figures/cr_lshape_c0.pdf, ../figures/cr_lshape_cmax0.pdf, table_cr_lshape.tex (this directory).
+Run: python make_figures.py
+Outputs: ../figures/cr_lshape_c0.pdf, ../figures/cr_lshape_cmax0.pdf (Figs. SM1, SM2 of the supplement) and
+table_cr_lshape.tex (this directory).
 Grayscale-safe: series are distinguished by marker and line style (and gray level); every panel has a legend.
 """
 import json
@@ -14,7 +15,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIG = os.path.join(HERE, '..', '..', 'figures')
+FIG = os.path.join(HERE, '..', 'figures')
 R = json.load(open(os.path.join(HERE, 'results_main.json')))
 SIGMA = R['meta']['sigma']
 UNC_MAX = 0.01            # a row is plotted/tabulated only if numerical uncertainty / error < 1 %

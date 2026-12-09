@@ -11,7 +11,7 @@ asymptotically affine in log n, and a finite limit of Q at supercritical grading
 Each curve is divided by its value at the largest n, so that the global and disk quantities share one linear axis;
 an affine function of log n stays a straight line under this scaling.  Rows: solution; columns: p.  n >= 8.
 
-Run: python make_figure_log.py  ->  ../../figures/log_diagnostic.pdf; prints the increments per doubling.
+Run: python make_figure_log.py  ->  ../figures/log_diagnostic.pdf; prints the increments per doubling.
 """
 import json
 import os
@@ -23,7 +23,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIG = os.path.join(HERE, '..', '..', 'figures')
+FIG = os.path.join(HERE, '..', 'figures')
 MAIN = json.load(open(os.path.join(HERE, '..', 'main_numerics', 'results_main.json')))
 CUT = json.load(open(os.path.join(HERE, 'results_cutoff.json')))
 UNC_MAX = 0.01      # same reliability filter as main_numerics/make_figures.py

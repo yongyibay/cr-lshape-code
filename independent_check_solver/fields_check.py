@@ -1,6 +1,6 @@
 """Independent mpmath check of the manufactured omega = -Delta psi and f = Delta^2 psi used for loads and errors
 (ref_solver.independent_fields_check: own sigma, own clamped-wedge null vector by SVD, own normalization,
-derivatives by mp.diff) against scripts/cr_lshape_numerics.fields at 12 points."""
+derivatives by mp.diff) against ../main_numerics/cr_lshape_numerics.fields at 12 points."""
 import json
 import os
 

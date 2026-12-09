@@ -1,7 +1,7 @@
 """Shared code for the convex-corner and second-mode experiments (SINUM paper).
 
-Imports the original driver scripts/cr_lshape_numerics.py (module `cr`) without editing it and redirects four of its
-module-level names at run time (monkeypatching, documented in README.md):
+Imports the original driver ../main_numerics/cr_lshape_numerics.py (module `cr`) without editing it and redirects four
+of its module-level names at run time (monkeypatching, documented in README.md):
     cr.breakpoints : two-ended graded mesh t_j = G(j/n), G = regularized incomplete beta I_tau(beta, beta_c), mirrored;
                      Space1D/Disc2D are called with beta = (beta, beta_c) (they only pass beta on to breakpoints)
     cr.quad1d      : the original rule plus geometric subdivision toward the outer ends +-1 (convex corners)
@@ -200,7 +200,7 @@ def breakpoints2(n, beta):
 
 
 def mesh_check(beta, beta_c, ns=(8, 16, 32, 64, 128, 256, 512, 1024)):
-    """min and max over j and n of h_j n / w_j, w_j = min((j/n)^(beta-1), ((n+1-j)/n)^(beta_c-1))  (Assumption 4.1)"""
+    """min and max over j and n of h_j n / w_j, w_j = min((j/n)^(beta-1), ((n+1-j)/n)^(beta_c-1))  (Assumption A)"""
     lo, hi = np.inf, 0.0
     for n in ns:
         t = half_breakpoints(n, beta, beta_c)

@@ -1,7 +1,7 @@
 #!/bin/bash
 # Recomputation of the final Table 2 entries at strong grading (largest n of each series):
 # C^0Q_1 n=256, C^0Q_2 n=128, C^0Q_3 n=64, critical and supercritical grading.
-# Memory per run up to about 7 GB; four runs at a time, four threads each.
+# Memory per run up to about 14 GB (n = 128, 256); four runs at a time, four threads each.
 set -e
 export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4
 PY=${PYTHON:-python3}

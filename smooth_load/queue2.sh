@@ -1,6 +1,5 @@
 #!/bin/bash
-# Production queue (second version, reordered after the first queue.sh was stopped once the series
-# cmax0_p3_crit_bc1 had reached n = 128, because the machine was loaded and runs were ~3x slower than expected).
+# Production runs of the smooth-load test, stages 1-4 (see README.md for the commands to run before and after).
 # One Python process per series, sequential; run_series.py skips levels already done.
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}

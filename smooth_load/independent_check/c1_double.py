@@ -1,9 +1,9 @@
 """Independent c1 check: omega_h / r^(sigma-1) on the bisector direction (-1,-1)/sqrt2,
-where Theta1 = max Theta1 = 1 in the convention of the paper; own double-precision solver my_cr.py."""
+where Theta1 = max Theta1 = 1 in the convention of the paper; own double-precision solver cr_double.py."""
 import sys
 import numpy as np
 from scipy.interpolate import BSpline
-import my_cr as M
+import cr_double as M
 kind, p, beta, bc, n = sys.argv[1], int(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5])
 s = M.solve(M.full_mesh(n, n, beta, bc), p, kind)
 r = 10.0 ** -np.arange(1, 7)

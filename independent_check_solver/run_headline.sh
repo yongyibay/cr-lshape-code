@@ -1,7 +1,7 @@
 #!/bin/bash
 # Recomputation of two strongly graded C^0 cases
 # that enter the Table 2 rates at the largest n (e_{n/2}): C^0Q_2, beta=3/sigma, n=64 and C^0Q_1, beta=2/sigma, n=128.
-# The final entries C^0Q_2 n=128 and C^0Q_3 n=64 need about 6.5 GB and 3.5 GB here, above the 3 GB per-process limit used here.
+# The final entries C^0Q_2 n=128 and C^0Q_3 n=64 need more than the 3 GB per process set here (run_endpoints.sh).
 set -e
 export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
 PY=${PYTHON:-python3}

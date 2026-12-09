@@ -1,10 +1,10 @@
-"""Write table_smooth_main.tex (tabular only) for Table tab:smooth of Sect. 5 of the main paper.
+"""Write table_smooth_main.tex (tabular only; a main-text table in an earlier version of the paper).
 
 Load f = 1, C^0Q_2, beta = 3/sigma (critical), meshes t_j = I_{j/n}(beta, beta_c), beta_c = 1, 2.
 Columns: interlevel differences d_n = ||omega_h^n - omega_h^{2n}|| (field cons[].diff.all of
 results/analysis_c0_p2_crit_bc{1,2}.json) and the share (cons[].diff.convex / cons[].diff.all)^2 of d_n^2 from the
 squares of half-width 1/4 about the five convex corners, at n = 16, 32, 64 (the finest level is 128).
-The same d_n are printed in Table tab:supp-smooth-dn (SM3); the share at n = 64 in tab:supp-smooth.
+The same d_n are printed in Table SM9 (SM3); the share at n = 64 in Table SM10 and in Sect. 5.
 
 Reads stored results only, recomputes nothing.
 Usage (from this directory): python table_smooth_main.py

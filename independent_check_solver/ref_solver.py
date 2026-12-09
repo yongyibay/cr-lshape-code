@@ -1,11 +1,11 @@
 """Independent extended-precision reference solver for the Ciarlet-Raviart (CR) method on the L-shaped domain
-(SINUM paper).  Shares no solver code with scripts/mode_solver.py.
+(SINUM paper).  Shares no solver code with ../main_numerics/mode_solver.py.
 
 Discretization (paper, section 2): Omega = (-1,1)^2 minus [0,1)^2, V_R = S (x) S with breakpoints +-(j/n)^beta
 (the double-precision breakpoints of the paper's code, taken as exact dyadic rationals), V_h = V_R|Omega,
 Psi_h = {v in V_h : v = 0 on dOmega}.  S = C^0 Q_p ('c0') or degree p, C^{p-1} except C^0 at 0 ('cmax0').
 
-Method (paper (2.4)/(2.6)): omega_h = omega_f - P_H omega_f.
+Method (paper (2.5), (2.7)): omega_h = omega_f - P_H omega_f.
   * 1D: B-spline pieces as exact rational polynomials on every cell (Cox-de Boor on polynomials with Fractions),
     exact rational mass/stiffness matrices of the two halves [-1,0], [0,1].
   * 2D: every entry of A = Kx^-(x)My + Mx^-(x)Ky + Kx^+(x)My^- + Mx^+(x)Ky^- and M = Mx^-(x)My + Mx^+(x)My^-
@@ -17,7 +17,7 @@ Method (paper (2.4)/(2.6)): omega_h = omega_f - P_H omega_f.
     scaling; omega_h = L_M^{-T} (I - Q Q^T) L_M^T omega_f.  No normal equations.
   * Loads and errors: own quadrature (anisotropic quadtree refinement toward the origin with leaf size <= eta *
     distance to 0, tensor Gauss-Legendre on leaves, Duffy transform with power grading on the cells touching 0).
-  * Manufactured f, omega: taken from scripts/cr_lshape_numerics.fields and cross-checked
+  * Manufactured f, omega: taken from ../main_numerics/cr_lshape_numerics.fields and cross-checked
     against an independent mpmath implementation (own sigma, own wedge null vector, mp.diff derivatives).
 """
 import ctypes
@@ -433,7 +433,7 @@ class RefSolver:
 
     # ------------------------------------------------------------------ residuals
     def res_a(self, z):
-        """(2.4a) residual: min over psi of the M^{-1}-dual norm of (z, tau) - a(tau, psi), tau in V_h, relative to
+        """(2.5a) residual: min over psi of the M^{-1}-dual norm of (z, tau) - a(tau, psi), tau in V_h, relative to
         ||z||; equals ||P_H z|| / ||z|| because V_h = H_h (+) ran A_Omega (L^2-orthogonal)."""
         y = self.LMt(self.vec(z))
         nz = self.xp.norm(y)
@@ -441,7 +441,7 @@ class RefSolver:
         return self.xp.norm(np.ascontiguousarray(y[:self.sp.nB])) / nz
 
     def res_b(self, z, F_V):
-        """(2.4b) residual: ||A_PV z - F_P||_{A_PP^{-1}} / ||F_P||_{A_PP^{-1}} (dual norm of the residual functional
+        """(2.5b) residual: ||A_PV z - F_P||_{A_PP^{-1}} / ||F_P||_{A_PP^{-1}} (dual norm of the residual functional
         on Psi_h in the energy norm |.|_1, relative to that of the load)"""
         sp, xp = self.sp, self.xp
         F = self.vec(F_V)

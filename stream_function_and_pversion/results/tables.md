@@ -1,7 +1,7 @@
 ## (1) Stream function, C^0Q_p, psi = S_1 b (results/stream_main_p*.json)
 
 
-### p=1, uniform, beta=1.0000: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 0.544; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
+### p=1, uniform, beta=1.0000: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 0.544; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 128 | 49665 | 1.0e+00 | 2.60e-02 | 0.54 | 2.27e-04 | 1.14 | 4.96e-05 | 1.13 | 4.15e-03 | 1.00 | 1.056 | 2.0e-12 | 1.3e-11 | 0.004 | 0.002 | 5.0e-12 | 3.0e-11 |
 | 256 | 197633 | 1.0e+00 | 1.79e-02 | 0.54 | 1.05e-04 | 1.12 | 2.32e-05 | 1.09 | 2.07e-03 | 1.00 | 1.056 | 6.4e-12 | 7.4e-11 | 0.003 | 0.001 | 1.3e-11 | 2.2e-11 |
 
-### p=1, beta2, beta=2.0000: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 1.089; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
+### p=1, beta2, beta=2.0000: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 1.089; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | 128 | 49665 | 2.6e+02 | 2.15e-03 | 1.24 | 7.00e-05 | 1.99 | 3.12e-05 | 1.99 | 6.95e-03 | 1.00 | 1.075 | 6.9e-11 | 2.8e-11 | 0.017 | 0.016 | 4.9e-12 | 9.0e-12 |
 | 256 | 197633 | 5.1e+02 | 9.76e-04 | 1.14 | 1.76e-05 | 2.00 | 7.81e-06 | 2.00 | 3.48e-03 | 1.00 | 1.064 | 3.6e-10 | 1.7e-10 | 0.009 | 0.009 | 8.4e-11 | 4.7e-11 |
 
-### p=1, crit, beta=3.6732: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 2.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
+### p=1, crit, beta=3.6732: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 2.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@
 | 128 | 49665 | 1.6e+06 | 2.10e-03 | 2.00 | 2.33e-04 | 1.99 | 1.05e-04 | 1.98 | 1.22e-02 | 0.99 | 1.346 | 1.3e-09 | 2.4e-11 | 0.166 | 0.143 | 5.4e-12 | 1.0e-12 |
 | 256 | 197633 | 1.0e+07 | 5.25e-04 | 2.00 | 5.83e-05 | 2.00 | 2.62e-05 | 2.00 | 6.09e-03 | 1.00 | 1.347 | 2.4e-08 | 2.1e-10 | 0.166 | 0.143 | 3.9e-11 | 2.6e-13 |
 
-### p=1, super, beta=4.5915: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 2.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
+### p=1, super, beta=4.5915: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 2.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@
 | 256 | 197633 | 2.0e+09 | 8.15e-04 | 2.00 | 9.13e-05 | 2.00 | 4.10e-05 | 1.99 | 7.54e-03 | 1.00 | 1.363 | 7.2e-08 | 2.3e-10 | 0.169 | 0.146 | 3.6e-11 | 1.3e-11 |
 
 
-### p=2, uniform, beta=1.0000: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 0.544; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.544
+### p=2, uniform, beta=1.0000: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 0.544; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.544
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -61,7 +61,7 @@
 | 64 | 49665 | 1.0e+00 | 2.45e-02 | 0.54 | 1.43e-04 | 1.10 | 3.24e-05 | 1.09 | 2.18e-04 | 1.63 | 1.072 | 2.2e-12 | 2.1e-11 | 0.003 | 0.001 | 1.7e-11 | 3.4e-09 |
 | 128 | 197633 | 1.0e+00 | 1.68e-02 | 0.54 | 6.70e-05 | 1.10 | 1.52e-05 | 1.09 | 8.19e-05 | 1.42 | 1.072 | 7.4e-12 | 5.9e-11 | 0.002 | 0.001 | 6.1e-11 | 4.8e-08 |
 
-### p=2, beta2, beta=2.0000: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 1.089; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 2.000
+### p=2, beta2, beta=2.0000: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 1.089; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 2.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@
 | 64 | 49665 | 1.3e+02 | 2.64e-03 | 1.09 | 1.73e-06 | 2.27 | 2.17e-06 | 2.97 | 4.64e-04 | 1.99 | 1.076 | 4.5e-11 | 1.0e-09 | 0.000 | 0.001 | 1.6e-09 | 5.6e-10 |
 | 128 | 197633 | 2.6e+02 | 1.24e-03 | 1.09 | 3.76e-07 | 2.20 | 2.81e-07 | 2.95 | 1.16e-04 | 2.00 | 1.076 | 4.8e-10 | 2.3e-08 | 0.000 | 0.000 | 1.2e-08 | 2.2e-08 |
 
-### p=2, crit, beta=5.5098: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 3.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 2.000
+### p=2, crit, beta=5.5098: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 3.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 2.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@
 | 64 | 49665 | 7.4e+08 | 3.15e-04 | 2.96 | 6.05e-06 | 3.95 | 4.06e-05 | 2.90 | 3.28e-03 | 1.94 | 1.153 | 5.0e-08 | 1.1e-09 | 0.023 | 0.259 | 4.6e-10 | 5.8e-11 |
 | 128 | 197633 | 1.7e+10 | 3.97e-05 | 2.99 | 3.81e-07 | 3.99 | 5.16e-06 | 2.98 | 8.29e-04 | 1.98 | 1.081 | 3.4e-06 | 6.0e-08 | 0.012 | 0.261 | 6.4e-09 | 1.4e-09 |
 
-### p=2, super, beta=6.8873: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 3.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 2.000
+### p=2, super, beta=6.8873: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 3.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 2.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -95,7 +95,7 @@
 | 128 | 197633 | 1.7e+13 | 7.59e-05 | 2.99 | 9.18e-07 | 3.98 | 9.96e-06 | 2.96 | 1.29e-03 | 1.97 | 1.103 | 2.1e-05 | 4.1e-08 | 0.015 | 0.262 | 1.4e-08 | 1.4e-09 |
 
 
-### p=3, uniform, beta=1.0000: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 0.544; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.544
+### p=3, uniform, beta=1.0000: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 0.544; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 1.544
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -105,7 +105,7 @@
 | 32 | 28033 | 1.0e+00 | 2.61e-02 | 0.54 | 1.52e-04 | 1.10 | 3.44e-05 | 1.09 | 1.71e-04 | 1.23 | 1.082 | 1.3e-12 | 8.3e-12 | 0.003 | 0.001 | 4.6e-12 | 3.9e-09 |
 | 64 | 111361 | 1.0e+00 | 1.79e-02 | 0.54 | 7.12e-05 | 1.10 | 1.62e-05 | 1.09 | 7.59e-05 | 1.17 | 1.082 | 7.5e-12 | 6.2e-11 | 0.002 | 0.001 | 6.7e-11 | 3.3e-08 |
 
-### p=3, beta2, beta=2.0000: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 1.089; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 3.000
+### p=3, beta2, beta=2.0000: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 1.089; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 3.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -115,7 +115,7 @@
 | 32 | 28033 | 6.3e+01 | 4.00e-03 | 1.09 | 3.52e-06 | 2.18 | 8.41e-07 | 2.66 | 3.98e-05 | 2.98 | 1.084 | 3.0e-11 | 6.8e-10 | 0.000 | 0.000 | 3.7e-10 | 2.9e-08 |
 | 64 | 111361 | 1.3e+02 | 1.88e-03 | 1.09 | 7.78e-07 | 2.18 | 1.79e-07 | 2.24 | 5.03e-06 | 2.98 | 1.084 | 2.1e-10 | 2.7e-09 | 0.000 | 0.000 | 3.8e-09 | 2.1e-05 |
 
-### p=3, crit, beta=7.3464: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 4.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 3.000
+### p=3, crit, beta=7.3464: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 4.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 3.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -125,7 +125,7 @@
 | 32 | 28033 | 2.4e+10 | 1.83e-04 | 3.57 | 8.87e-07 | 4.78 | 3.44e-05 | 3.58 | 1.60e-03 | 2.70 | 1.584 | 6.3e-07 | 2.9e-08 | 0.005 | 0.307 | 7.5e-09 | 8.4e-11 |
 | 64 | 111361 | 2.0e+12 | 1.25e-05 | 3.87 | 2.82e-08 | 4.97 | 2.35e-06 | 3.88 | 2.13e-04 | 2.92 | 1.633 | 5.5e-05 | 6.3e-06 | 0.002 | 0.307 | 2.2e-06 | 1.7e-08 |
 
-### p=3, super, beta=9.1830: predicted rate (Thm rates, upper bound) min(sigma beta, p+1) = 4.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 3.000
+### p=3, super, beta=9.1830: predicted rate (Proposition 4.7, upper bound) min(sigma beta, p+1) = 4.000; best-approximation rate for grad(psi-psi_h) min(p, (1+sigma)beta) = 3.000
 
 | n | nV | aspect | ||w-w_h|| | rate | ||grad(Jpsi~-psi_h)|| | rate | ||psi-psi_h|| | rate | ||grad(psi-psi_h)|| | rate | err/best | unc(w) | unc(stream) | corG | corL2 | zeta L2 two routes rel. diff | grad route1 vs 2 rel. diff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

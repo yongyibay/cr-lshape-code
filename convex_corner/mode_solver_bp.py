@@ -1,5 +1,5 @@
-"""[COPY of scripts/mode_solver.py for repro/convex: Half1D accepts arbitrary half-interval breakpoints
-(argument bp_half); see README.md for the diff.  Nothing else changed.]
+"""[Copy of ../main_numerics/mode_solver.py for the convex-corner experiments: Half1D accepts arbitrary
+half-interval breakpoints (argument bp_half); see README.md for the diff.  Nothing else changed.]
 
 Cancellation-free solver for the Ciarlet-Raviart system on the L-shaped domain with tensor B-splines on strongly
 graded meshes (used by cr_lshape_numerics.py).

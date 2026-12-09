@@ -1,7 +1,7 @@
 #!/bin/bash
 # guard.sh LOG -- CMD...: run CMD with OMP/OPENBLAS/MKL_NUM_THREADS=2, stdout+stderr appended to LOG, poll the RSS
-# every 2 s and kill the process above 2.9 GB (project rule: < 3 GB per Python process); records the peak RSS.
-# (copy of repro/convex/guard.sh, appending instead of overwriting)
+# every 2 s and kill the process above 2.9 GB (limits a run to 3 GB resident memory); records the peak RSS.
+# (as ../convex_corner/guard.sh, but appending to LOG instead of overwriting it)
 LOG=$1; shift; shift
 export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
 "$@" >> "$LOG" 2>&1 &

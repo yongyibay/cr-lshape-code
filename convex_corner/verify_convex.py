@@ -144,14 +144,14 @@ for rr0, t0 in ((1e-2, np.pi / 4), (1e-5, np.pi / 4), (1e-3, 0.2)):
     print(f'  r_c={rr0:.0e} theta={t0:.3f}: omega r^(1-kappa) = {om * rr0 ** (1 - C.KAPPA):.12f}, '
           f'Re(r^(i tau) Theta_c) = {pred:.12f}')
 
-# meshes: Assumption 4.1 (h_j n / w_j bounded above and below, n = 8..1024)
+# meshes: Assumption A (h_j n / w_j bounded above and below, n = 8..1024)
 mc = {}
 for p in (1, 2, 3):
     for bet in sorted({1.25 * (p + 1) / C.SIGMA, (p + 1) / float(C.LAM2), 1.25 * (p + 1) / float(C.LAM2), 1.0}):
         for bc_ in (1.0, 2.0):
             lo, hi = C.mesh_check(bet, bc_)
             mc[f'{bet:.4f},{bc_:g}'] = (lo, hi)
-print('  Assumption 4.1 check, min/max of h_j n / w_j over j and n = 8..1024:')
+print('  Assumption A check, min/max of h_j n / w_j over j and n = 8..1024:')
 for k, (lo, hi) in mc.items():
     print(f'    beta,beta_c = {k}: [{lo:.4f}, {hi:.4f}]')
 rep['mesh_check'] = mc

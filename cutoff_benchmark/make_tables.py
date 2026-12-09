@@ -2,7 +2,7 @@
 """Tables and the critical-grading diagnostic of the cutoff benchmark from results_cutoff.json.
 
     table_cutoff.tex       : largest n of every series (p, n, beta, error, ratio error/best approximation, rate,
-                             r_pred = min(sigma beta, p+1)); booktabs, style of ../main_numerics/table_rework_errors.tex
+                             r_pred = min(sigma beta, p+1)); booktabs, style of ../main_numerics/table_errors.tex
     table_cutoff_full.tex  : all n of every series (error, best approximation, ratio, rate, rate of the best
                              approximation, reliability test value ||omega_h - omega_h^pert|| / ||omega - omega_h||);
                              split by degree into table_cutoff_full_p1.tex and table_cutoff_full_p23.tex

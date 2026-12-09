@@ -1,4 +1,4 @@
-"""Shared paths, loaders and number formatting for the table builders and the number audit.
+"""Shared paths, loaders and number formatting for the table builders.
 
 Reads stored results only
 (no computation of omega_h); nothing here writes outside this directory.
@@ -19,7 +19,6 @@ F_BOUND = os.path.join(SCRIPTS, 'results_bound.json')
 F_CROSS = os.path.join(SCRIPTS, 'results_crosscheck.json')
 F_QUAD = os.path.join(SCRIPTS, 'results_quadcheck.json')
 F_TABLE1 = os.path.join(SCRIPTS, 'table_cr_lshape.tex')
-F_S5 = os.path.join(PAPER, 'paper_sections', 's5_numerics.tex')   # optional: section 5 of the paper, for the audit
 F_EXP1 = os.path.join(CONVEX, 'exp1_main.json')
 F_EXP2 = os.path.join(CONVEX, 'exp2_main.json')
 F_PROXY = os.path.join(CONVEX, 'proxy_tensor.json')
@@ -81,7 +80,7 @@ def sci_plain(x, sig=3):
 
 
 def sci_tex(x, sig=3):
-    """Same style as scripts/table_cr_lshape.tex: $5.55\\mathrm{e}{-2}$."""
+    """Same style as ../main_numerics/table_cr_lshape.tex: $5.55\\mathrm{e}{-2}$."""
     m, e = mant_exp(x, sig)
     return '$%s\\mathrm{e}{%d}$' % (m, e)
 

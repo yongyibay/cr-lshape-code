@@ -1,4 +1,4 @@
-"""Thin wrapper around the paper's mode solver (scripts/cr_lshape_numerics.py + scripts/mode_solver.py, imported
+"""Thin wrapper around the paper's mode solver (../main_numerics/cr_lshape_numerics.py and mode_solver.py, imported
 unchanged).  Runs in its own process (called by run_case.py) and stores the omega_h coefficient vectors in the raw
 B-spline basis (index set V of the paper's code) in an .npz file.
 

@@ -1,4 +1,4 @@
-"""Table 2 of the paper (table_rework_errors.tex) from the stored results.
+"""Table 2 of the paper (table_errors_disk.tex; table_errors.tex without the disk column) from the stored results.
 
 Vorticity columns (C^0Q_p, p = 1, 2, 3; beta = 1, 2, (p+1)/sigma, 1.25 (p+1)/sigma; largest n = 256, 128, 64)
 from results_main.json (kind 'c0'):
@@ -11,12 +11,12 @@ Stream-function columns from ../stream_function_and_pversion/results/stream_main
 
 Option --disk adds, after 'rate', the rate log2(d_{n/2} / d_n) of the disk error
 d_n = ||omega - omega_h||_{L2(Omega cap {r < 1/4})} (field err_disk, stored as the norm, not its square;
-see Disc2D.errors in cr_lshape_numerics.py) and writes table_rework_errors_disk.tex.  It also prints the disk
+see Disc2D.errors in cr_lshape_numerics.py) and writes table_errors_disk.tex.  It also prints the disk
 rates of all rows and, for the strong gradings, the fraction err_disk^2 / err^2 of the squared error inside r < 1/4.
 
 Usage:
-  python make_table_errors.py            # writes table_rework_errors.tex
-  python make_table_errors.py --disk     # writes table_rework_errors_disk.tex
+  python make_table_errors.py            # writes table_errors.tex
+  python make_table_errors.py --disk     # writes table_errors_disk.tex
   python make_table_errors.py --out PATH # writes to PATH instead
 """
 import argparse
@@ -115,7 +115,7 @@ def main():
     args = ap.parse_args()
     sigma, vort, stream = load()
     rows = table_rows(sigma, vort, stream)
-    out = args.out or os.path.join(HERE, 'table_rework_errors_disk.tex' if args.disk else 'table_rework_errors.tex')
+    out = args.out or os.path.join(HERE, 'table_errors_disk.tex' if args.disk else 'table_errors.tex')
     with open(out, 'w') as fh:
         fh.write(render(rows, args.disk))
     print(f'wrote {out}')

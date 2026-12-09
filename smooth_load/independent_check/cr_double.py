@@ -157,4 +157,4 @@ if __name__ == '__main__':
     print(json.dumps(out['d']), flush=True)
     tag = f"{kind}_p{p}_b{beta:.4f}_bc{bc:g}_N{N}"
     json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                     f'my_{tag}.json'), 'w'), indent=1)
+                                     f'cr_double_{tag}.json'), 'w'), indent=1)

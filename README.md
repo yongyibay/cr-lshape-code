@@ -12,14 +12,15 @@ supplementary materials.
   time with 2 or 4 threads each and need up to about 14 GB per process.
 - The shell scripts use the Python given in `$PYTHON` (default `python3`).
 
-The stored results (`*.json`) reproduce all tables without recomputation. Large solution arrays (`*.npz`) are not
-included; the scripts regenerate them.
+The stored results (`*.json`) reproduce all tables without recomputation. Large solution arrays (`*.npz`, `*.npy`),
+the compiled kernels of `independent_check_solver/` and the run logs (`logs/` folders) cited in the README files are
+not included; the commands below regenerate them.
 
 ## Folders
 
 | Folder | Computes | Paper |
 |---|---|---|
-| `main_numerics/` | Main solver for the Ciarlet–Raviart method with tensor-product splines on the L-shape (`cr_lshape_numerics.py`, `mode_solver.py`); vorticity errors, best approximations, rates; LaTeX tables `table_*.tex` (Table 2: `make_table_errors.py --disk` writes `table_rework_errors_disk.tex`). The part `bound` (`results_bound.json`) is a superseded check of an earlier, weaker form of the bound (coefficient 5), kept for the record; see `bound_check/` | Sect. 5, Table 2, SM2 |
+| `main_numerics/` | Main solver for the Ciarlet–Raviart method with tensor-product splines on the L-shape (`cr_lshape_numerics.py`, `mode_solver.py`); vorticity errors, best approximations, rates; LaTeX tables `table_*.tex` (Table 2: `make_table_errors.py --disk` writes `table_errors_disk.tex`). The part `bound` (`results_bound.json`) is a superseded check of an earlier, weaker form of the bound (coefficient 5), kept for the record; see `bound_check/` | Sect. 5, Table 2, SM2 |
 | `stream_function_and_pversion/` | Stream-function errors, locally graded meshes, conditioning; p-version (not reported in this version of the paper) | Sect. 5, Figure 1, SM7 |
 | `cutoff_benchmark/` | Exact solution chi(r) Sigma_1 with a smooth load on power and locally graded meshes; verification of the fields; scaled-error figure `figures/log_diagnostic.pdf` | Sect. 5, SM8 |
 | `independent_check_solver/` | A separately written extended-precision solver (double-double and binary128 kernels in C) that recomputes 20 cases, among them all errors entering the strong-grading rates of Table 2 | Sect. 5, SM1 |
@@ -52,7 +53,8 @@ OMP_NUM_THREADS=2 python cr_lshape_numerics.py main
 OMP_NUM_THREADS=2 python cr_lshape_numerics.py main --resume --extend --nmax 256 --only c0:1,cmax0:2,cmax0:3
 python analyze.py
 python make_figures.py            # supplement figures and table_cr_lshape.tex
-python make_figure_rework_s5.py   # Figure 1 of the paper (uses stream_function_and_pversion/results)
+python make_figure_numerics.py    # Figure 1 of the paper (uses stream_function_and_pversion/results)
+python make_table_errors.py --disk   # Table 2 of the paper
 ```
 The part `bound` of `cr_lshape_numerics.py` is not part of this workflow: it checks an earlier, weaker form of the
 bound (coefficient 5) and is kept with its stored results (`results_bound.json`) for the record only. The check of
@@ -68,11 +70,11 @@ python pversion.py --pmax 24 --pmp 8 --pmode 16
 python pversion.py --pmin 25 --pmax 32 --pmp 0 --pmode 0 --out pversion_ext.json
 python conditioning.py energy; python conditioning.py oned; python conditioning.py twod
 python conditioning.py dps;    python conditioning.py dps2
-python analyze_rework.py
-python make_figures_rework.py    # working figures in figures/ of this folder
+python analyze.py                # results/tables.md, results/analysis.json
+python make_figures.py           # working figures in figures/ of this folder
 ```
 
-**Independent extended-precision check** (about 1 h 45 min, up to 2.6 GB):
+**Independent extended-precision check** (cases a-g: about 1 h 45 min, up to 2.6 GB):
 ```bash
 cd independent_check_solver
 gcc -O2 -march=native -ffp-contract=off -fno-fast-math -fopenmp -fPIC -shared -o build/xpkern_dd.so xpkern.c -lm
@@ -99,16 +101,17 @@ python make_tables.py; python make_tables_local.py; python make_figure_log.py
 **Supplement experiments:**
 - **Convex corner:** run the scripts in `convex_corner/` (`verify_convex.py`, `run_exp1.py`, `run_exp2.py`,
   `proxy_tensor.py`, `proxy_oscfit.py`, then `analyze.py`).
-- **Smooth load:** `smooth_load/queue*.sh`, then `analyze.py`, `summarize.py`, `c1_estimate.py` and
-  `table_smooth_main.py`; `smooth_load/independent_check/` holds a separately written
-  double-precision cross-check (`my_cr.py`, `my_c1.py`) of the coarse levels.
+- **Smooth load:** the runs listed in `smooth_load/README.md` (`queue2.sh`, `queue5.sh`), then `analyze.py`,
+  `summarize.py`, `c1_estimate.py` and `table_smooth_main.py`; `smooth_load/independent_check/` holds a separately
+  written double-precision cross-check (`cr_double.py`, `c1_double.py`) of the coarse levels.
 - **Two-sided bound** (Theorem 3.7, Sect. 5 and SM4; the authoritative reproduction of this check):
   `bound_check/run_all.sh` (42 cases at strong grading) and `bound_check/bound_old.py` (the 24 cases of the
   superseded part `bound` of `main_numerics/`, recomputed with coefficient 4), then `analyze.py`.
 - **C^1 lines:** `c1_lines/c1lines.py main` and `run_supp.sh`, then `analyze.py`.
 - **Supplement tables** (seconds): `supplement_tables/run_all.sh`.
 
-`guard.sh` and `watchdog.sh` only limit memory and threads; they can be omitted.
+`guard.sh` and `watchdog.sh` only limit memory and threads; they can be omitted. The empty `logs/` folders (and
+`independent_check_solver/build/`) receive the run logs and the compiled kernels; the scripts expect them to exist.
 
 ## Changes
 

@@ -1,9 +1,9 @@
-"""Supplementary tables of every run in scripts/results_main.json, and the data for two referee questions.
+"""Supplementary tables of every run in ../main_numerics/results_main.json, and the data of SM2.1 (results for p = 3).
 
 Writes
   supp_table_main.tex     one booktabs table per space (5 tables), all beta and all n = 4..256
   supp_table_main.json    the unrounded values behind every printed entry
-  referee_answers.json    p = 3 rates of err and of best; C^0Q_3 ratios at every n
+  p3_checks.json          p = 3 rates of err and of best; C^0Q_3 ratios at every n
 """
 import json
 import os
@@ -82,7 +82,7 @@ with open(os.path.join(HERE, 'supp_table_main.tex'), 'w') as fh:
 with open(os.path.join(HERE, 'supp_table_main.json'), 'w') as fh:
     json.dump(dict(source=rel(F_MAIN), reliability_threshold=REL_TOL, rows=out_json), fh, indent=1)
 
-# ------------------------------------------------------------------ referee questions
+# ------------------------------------------------------------------ results for p = 3 (SM2.1)
 ans = dict(source=rel(F_MAIN), p3_rates=[], c0q3_ratios=[])
 print('Q1: p = 3, strong grading: observed rates of err and best')
 for kind in ('c0', 'cmax0'):
@@ -107,5 +107,5 @@ for lab in ('uniform', 'beta2', 'crit', 'super'):
     ans['c0q3_ratios'].append(dict(label=lab, beta=s['beta'], ratios=rr, increments=inc))
     print('  %-8s ' % lab + '  '.join('n=%d: %.4f' % x for x in rr) + '   increments ' +
           ' '.join('%+.4f' % d for d in inc))
-with open(os.path.join(HERE, 'referee_answers.json'), 'w') as fh:
+with open(os.path.join(HERE, 'p3_checks.json'), 'w') as fh:
     json.dump(ans, fh, indent=1)

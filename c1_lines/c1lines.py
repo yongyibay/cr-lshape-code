@@ -22,13 +22,13 @@ B-spline basis and that random Psi_h functions vanish on all six boundary pieces
 
 Solver: assembled double-precision P_H solver of the original driver (omega_h = omega_f - P_H omega_f, SuperLU for the
 Dirichlet block, dense Cholesky of the scaled Gram matrix of the discrete harmonic extensions, iterative refinement on
-the full CR system with componentwise backward error).  The mode solver of scripts/mode_solver.py does not apply to
-'cmax' (it needs C^0 at 0).  Reliability per run: perturbation test (all assembled entries and loads perturbed
+the full CR system with componentwise backward error).  The mode solver of ../main_numerics/mode_solver.py does not
+apply to 'cmax' (it needs C^0 at 0).  Reliability per run: perturbation test (all assembled entries and loads perturbed
 relatively by 1e-15 at random, two seeds, full re-solve); rows with max ||difference|| / error >= 1e-2 are flagged.
 For 'cmax0' the mode solver is run on the same discretization (crosscheck part / --mode) to validate the assembled
 solver on the beta = 3 meshes.
 
-Imports scripts/cr_lshape_numerics.py and scripts/mode_solver.py read-only (no monkeypatching).
+Imports ../main_numerics/cr_lshape_numerics.py and ../main_numerics/mode_solver.py read-only (no monkeypatching).
 
 Parts:  verify | main [--kinds cmax,cmax0] [--ps 2,3] [--betas 1,2,3] [--nmax 128] [--resume] [--out name]
         | crosscheck

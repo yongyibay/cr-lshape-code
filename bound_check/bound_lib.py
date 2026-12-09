@@ -1,6 +1,6 @@
 """Two-sided bound of Theorem 3.7 and the identity P_H omega = -P_H D (Theorem 3.1(d)) on strongly graded meshes.
 
-Imports the paper's scripts/cr_lshape_numerics.py (fields, Disc2D, u_ext, breakpoints) and scripts/mode_solver.py
+Imports ../main_numerics/cr_lshape_numerics.py (fields, Disc2D, u_ext, breakpoints) and ../main_numerics/mode_solver.py
 (Half1D, ModeSolver) read-only and unchanged.  New here:
   * quad1d_mf: the 1D rule of cr_lshape_numerics.quad1d (q Gauss points per subcell, geometric refinement toward 0
     with `levels` dyadic levels in the cells touching 0, uniform refinement to width <= hq) in which the innermost
@@ -9,7 +9,7 @@ Imports the paper's scripts/cr_lshape_numerics.py (fields, Disc2D, u_ext, breakp
     line-singular integrands: Pi_y psi~_xx contains psi~_xx(x, 0) ~ |x|^(sigma-1) (a singularity along the whole
     segment x = 0 of a y-cell, not only at the corner), and Pi_x u contains u(0, y) ~ |y|^(sigma-1).
     tail='gauss' reproduces quad1d exactly.
-  * Pi1D: the projection Pi of (2.3) for any spline space S (C^0 Q_p or C^{p-1} with C^0 at 0):
+  * Pi1D: the projection Pi of (2.4) for any spline space S (C^0 Q_p or C^{p-1} with C^0 at 0):
     Pi g = g(-1) + int Q g',  Q the L^2 projection onto S' (B-splines of degree p-1 on the same knot vector);
     (g', N_k) is evaluated by parts, (g', N_k) = sum_m g(t_m) [N_k(t_m^-) - N_k(t_m^+)] - int g N_k', so only values of
     g at the breakpoints and integrals of g are needed.  Coefficients of Pi g by cumulative sums, restarted at 0 with
@@ -111,7 +111,7 @@ def bspline_vals_ders(T, k, X):
 
 
 class Pi1D:
-    """Pi of (2.3) for the spline space with knot vector T (degree p), breakpoints b, integration rule (X, W)."""
+    """Pi of (2.4) for the spline space with knot vector T (degree p), breakpoints b, integration rule (X, W)."""
 
     def __init__(self, T, p, b, X, W):
         self.T, self.p, self.b, self.X, self.W = T, p, b, X, W

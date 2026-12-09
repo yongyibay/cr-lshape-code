@@ -4,9 +4,10 @@ c = (-1,-1), lam = kappa + i tau, on two-ended graded meshes t_j = I_{j/n}(beta,
 beta_c in {1, 2}.
 
 Parts
-    regress   : A = 0, beta_c = 1 (power mesh) against scripts/results_main.json (same problem, original code path)
+    regress   : A = 0, beta_c = 1 (power mesh) against ../main_numerics/results_main.json (same problem, original
+                code path)
     quadcheck : quadrature rules (q, levels, levels_end, hq) on three cases
-    main      : convergence study; results/exp1_main.json (resume-able, --extend adds larger n)
+    main      : convergence study; results/exp1_main.json (with --resume, adds the n above the largest stored one)
 Run: see README.md
 """
 import argparse

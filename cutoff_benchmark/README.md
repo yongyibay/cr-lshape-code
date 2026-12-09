@@ -25,7 +25,7 @@ derivatives of chi (see the docstring of `cutoff_fields.py`).
 | `table_cutoff.tex` | largest n of every series: p, n, beta, error, ratio error/best approximation, rate log2(e_{n/2}/e_n), r_pred = min(sigma beta, p+1) |
 | `table_cutoff_full.tex` | all n: error, best approximation, ratio, rate, rate of the best approximation, reliability test value |
 | `table_cutoff_full_p1.tex`, `table_cutoff_full_p23.tex` | the same split by degree; input by the supplement (SM8, Tables SM21 and SM22) |
-| `make_figure_log.py` | `../../figures/log_diagnostic.pdf` (Fig. SM3): scaled errors at strong grading for psi = Sigma_1 b and the cutoff solution, from `../main_numerics/results_main.json` and `log_diagnostic.json` |
+| `make_figure_log.py` | `../figures/log_diagnostic.pdf` (Fig. SM3): scaled errors at strong grading for psi = Sigma_1 b and the cutoff solution, from `../main_numerics/results_main.json` and `results_cutoff.json` |
 | `log_diagnostic.json` | at beta = (p+1)/sigma and 1.25 (p+1)/sigma: n^{2(p+1)} times the squared error and squared best approximation (global and disk r < 1/4), increments per doubling, fit a + b ln n |
 | `run_cutoff_local.py` | locally graded meshes (SM7.2): `check`, `quad`, `main --p P` (see the section below) |
 | `make_tables_local.py` | `table_cutoff_local.tex`, `table_cutoff_local_full.tex` (Table SM23), `summary_cutoff_local.json` from `results_cutoff_local.json` and `results_cutoff.json`; prints a text summary |
@@ -34,12 +34,10 @@ derivatives of chi (see the docstring of `cutoff_fields.py`).
 | `table_cutoff_local.tex` | largest n, locally graded (t* = 1/4) next to the power mesh at the same beta: p, n, mesh, beta, error, ratio error/best, rate, r_pred, reliability test value, max aspect ratio alpha |
 | `table_cutoff_local_full.tex` | all n of the locally graded series: error, best approximation, ratio, rate, rate of the best approximation, rate on the disk r < 1/4, reliability test value, alpha |
 | `summary_cutoff_local.json` | numbers of both tables, rates of the last two doublings (global and disk), run times, memory |
-| `logs/local_check.log`, `logs/local_quad.log`, `logs/local_main_p{1,2,3}.log`, `logs/make_tables_local.log` | stdout of the locally graded runs (with the GUARD peak-RSS lines) |
-| `logs/verify.log`, `logs/quadsel.log`, `logs/main.log`, `logs/make_tables.log` | stdout of the runs (with the GUARD peak-RSS lines); `logs/quadsel_first.log` is a first `quadsel` run before the production-rule check was added (same candidate numbers) |
 
 ## Code reuse
 
-No file outside this folder was changed. `run_cutoff.py` imports `../main_numerics/cr_lshape_numerics.py` (and through
+No file outside this folder is changed. `run_cutoff.py` imports `../main_numerics/cr_lshape_numerics.py` (and through
 it `mode_solver.py`) and calls `cutoff_fields.install(cr)`, which rebinds the module-level names `cr.fields` and
 `cr.u_ext`. `Disc2D.grid_pass` (load (f, tau), vorticity on the quadrature grid, hence the errors and the L2 best
 approximation) and `u_ext` look `fields` up in the module namespace at call time, and `mode_solver.py` does not
@@ -55,21 +53,30 @@ levels = 40, hq = 1/32 (`PROD_QUAD` in `run_cutoff.py`), whose relative change a
 3e-11 for the error and the best approximation in all checked cases. At the largest n the cells in the annulus are
 already narrower than 1/32 except for strongly graded p = 2, 3 meshes, so the rule differs from the default only there.
 
+The modules imported by the runs are the files of this release: `md5sum ../main_numerics/cr_lshape_numerics.py
+../main_numerics/mode_solver.py` gives 41d00a368195dde5ae86392a64072629 and 6b7207069d6e7869a0697f32a5e6545f
+(power meshes), and `md5sum ../stream_function_and_pversion/cr_lshape_numerics.py
+../stream_function_and_pversion/mode_solver.py` gives f104cd2107d287da57143d1e13d17c87 and
+be0cf1b0090c500b3e76871005aba557 (locally graded meshes; recorded by `run_cutoff_local.py` in the field `meta` of
+`results_verify_local.json` and `results_cutoff_local.json`).
+
 ## Commands (from this directory)
 
 ```
-PY=/path/to/python        # numpy 2.5.4, scipy 1.18.1, sympy 1.14.0, mpmath 1.3.0
+PY=python3                # numpy 2.5.4, scipy 1.18.1, sympy 1.14.0, mpmath 1.3.0
 ./guard.sh logs/verify.log  -- $PY run_cutoff.py verify
 ./guard.sh logs/quadsel.log -- $PY run_cutoff.py quadsel
-nohup ./guard.sh logs/main.log -- $PY run_cutoff.py main --resume > /dev/null 2>&1 &
+./guard.sh logs/main.log -- $PY run_cutoff.py main --resume
 $PY make_tables.py > logs/make_tables.log
+$PY make_figure_log.py
 ```
 
 `main` runs, strictly one after another in one process: p = 1, beta in {1, 2, 2/sigma, 1.25 * 2/sigma},
 n = 4..256; p = 2, beta in {1, 2, 3/sigma, 1.25 * 3/sigma}, n = 4..128; p = 3, beta in {4/sigma, 1.25 * 4/sigma},
 then {1, 2}, n = 4..64. `results_cutoff.json` is written after every run; `--resume` continues unfinished series.
 Environment: OMP_NUM_THREADS = OPENBLAS_NUM_THREADS = MKL_NUM_THREADS = 2 (set by `guard.sh`), one heavy process at a
-time, peak RSS logged by `guard.sh`.
+time, peak RSS logged by `guard.sh`. Run time: about 80 minutes for the 72 runs (largest single runs p = 1, n = 256:
+7.5 to 9 minutes); peak memory (ru_maxrss) 2410 MiB, for p = 3, n = 64.
 
 ## What was verified (`run_cutoff.py verify`, `results_verify.json`)
 
@@ -88,7 +95,8 @@ time, peak RSS logged by `guard.sh`.
    rule against q = 20, 60 levels, hq = 1/32 on p = 1, n = 8, beta = 1; p = 3, n = 32, beta = 1.25 * 4/sigma;
    p = 2, n = 64, beta = 1.25 * 3/sigma.
    The disk parts (r < 1/4) are integrated with the indicator of the disk on the tensor grid, which converges
-   slowly; their relative quadrature uncertainty is ~1e-4 to 1e-3 (as in the main study, `../main_numerics/quadcheck.log`).
+   slowly; their relative quadrature uncertainty is ~1e-4 to 1e-3 (as in the main study,
+   `../main_numerics/results_quadcheck.json`).
 
 Results of the checks: (1) |psi|, |grad psi| <= 3.4e-17 on all edges (exactly 0 on the outer edges); near the notch
 edge psi ~ d^2, grad psi ~ d. (2) max relative deviations 4.5e-9 (psi_x) to 1.6e-7 (f = -Delta omega), consistent
@@ -100,27 +108,16 @@ is below 6e-48. (4) f = 0 exactly for r < r1, all fields 0 for r > r2; |f| <= 4e
 (10, 40, 1/8): relative change of the error 1.3e-6 to 2.8e-6, of the best approximation 5e-9 to 3e-8; production
 rule (10, 40, 1/32): at most 1.8e-11 (error) and 2.1e-11 (best approximation) in all six checked cases.
 
-The run imported `../main_numerics/cr_lshape_numerics.py` with md5 41d00a368195dde5ae86392a64072629 and
-`mode_solver.py` with md5 6b7207069d6e7869a0697f32a5e6545f; the md5 sums of all files in `../main_numerics` were
-the same before and after the runs.
-
-## Run time and memory
-
-Production: 4782 s summed over the 72 runs (wall clock 06:35 to 07:55 on 2026-12-09); largest single runs p = 1,
-n = 256 (457-530 s). Peak RSS 2.31 GB by 2 s polling (`guard.sh`), ru_maxrss 2410 MiB (p = 3, n = 64). No run was
-skipped.
-
 ## Locally graded meshes (SM7.2)
 
 `run_cutoff_local.py` repeats the critical (beta = (p+1)/sigma) and 1.25-critical series on the locally graded meshes
-of the supplement (SM7.2, eq. sm-eq:local): on each half-interval t_j = t(j/n), t(s) = c_* s^beta for s <= s*,
+of the supplement (SM7.2, eq. (SM7.1)): on each half-interval t_j = t(j/n), t(s) = c_* s^beta for s <= s*,
 t* + (1 - t*)(s - s*)/(1 - s*) beyond, s* = beta t*/(1 - t* + beta t*), c_* = t* (s*)^(-beta), t* = 1/4;
 p = 1, n = 4..256; p = 2, n = 4..128; p = 3, n = 4..64.
 
 Mesh construction: the same as for the locally graded runs of the stream-function study
 (`../stream_function_and_pversion/run_stream.py`, stage `local`). `run_cutoff_local.py` imports that folder's copies
-of `cr_lshape_numerics.py` (md5 f104cd2107d287da57143d1e13d17c87) and `mode_solver.py` (md5
-be0cf1b0090c500b3e76871005aba557) unchanged; they differ from `../main_numerics` only in the docstrings and in
+of `cr_lshape_numerics.py` and `mode_solver.py` unchanged; they differ from `../main_numerics` only in the docstrings and in
 `mode_solver.half_bp`, through which `breakpoints()` and `Half1D` accept the mesh specification
 `('local', beta, tstar)`. For a float beta, half_bp returns (j/n)^beta, and the power-mesh runs are reproduced exactly.
 The cutoff solution is installed by `cutoff_fields.install(cr)` as in `run_cutoff.py`. `run_case` options are those
@@ -129,7 +126,7 @@ quadrature `PROD_QUAD` = (q = 10, levels = 40, hq = 1/32)).
 
 Checks (`run_cutoff_local.py check` and `quad`, `results_verify_local.json`):
 1. Breakpoints of `cr.breakpoints(n, ('local', beta, 1/4))` for all 42 (p, beta, n) of the runs against an
-   independent evaluation of sm-eq:local: max deviation 1.1e-16; symmetric and increasing; t(s*) = 1/4 and the one-sided
+   independent evaluation of eq. (SM7.1): max deviation 1.1e-16; symmetric and increasing; t(s*) = 1/4 and the one-sided
    slopes at s* agree with (1 - t*)/(1 - s*) to 1e-8 (finite differences); largest cell (1 - t* + beta t*)/n exactly,
    except p = 3, beta = 1.25 * 4/sigma, n = 4 (s* = 0.754, no cell lies entirely beyond s*; deviation 3e-4).
 2. The imported module uses the cutoff fields (`install`), and with float beta it reproduces the stored power-mesh
@@ -169,14 +166,16 @@ approximation of omega by V_h on these meshes, not in the Ciarlet-Raviart error 
 The rates on the disk r < 1/4 at the last doubling are 1.99, 2.00 (p = 1), 2.97, 2.95 (p = 2), 3.33, 4.17 (p = 3);
 the disk carries less than 1% of the squared error.
 
-Run: `GUARD_MAX_KB=3900000 ./guard.sh logs/local_main_p<p>.log -- $PY run_cutoff_local.py main --p <p>` for
-p = 1, 2, 3 concurrently (results file updated under an exclusive `fcntl` lock on `results_cutoff_local.json.lock`;
-`--resume` is implicit: finished n are skipped), after `check` and together with `quad`; then
-`$PY make_tables_local.py > logs/make_tables_local.log`. At most three of these processes at a time, each with
-OMP/OPENBLAS/MKL_NUM_THREADS = 2. Run time: 2319 s summed over the 36 production runs (p = 1: 999 s, p = 2: 972 s,
-p = 3: 348 s), wall clock 08:03 to 08:20 on 2026-12-09 (check 10 s, quadrature check 218 s); largest single runs
-p = 1, n = 256 (474 s, 376 s) and p = 2, n = 128 (466 s, 366 s). Peak RSS by 2 s polling 2.41 GB (p = 3 process),
-2.12 GB (p = 1), 2.06 GB (p = 2); ru_maxrss at most 2373 MiB. No run was skipped or killed.
+Commands:
 
-Note: the field `meta.mesh` of the stored `results_cutoff_local.json` reads "SM7.3", the number the subsection on
-locally graded meshes had while these runs were made; it is SM7.2 in the submitted supplement.
+```
+./guard.sh logs/local_check.log -- $PY run_cutoff_local.py check
+./guard.sh logs/local_quad.log -- $PY run_cutoff_local.py quad
+for p in 1 2 3; do GUARD_MAX_KB=3900000 ./guard.sh logs/local_main_p$p.log -- $PY run_cutoff_local.py main --p $p & done; wait
+$PY make_tables_local.py > logs/make_tables_local.log
+```
+
+The three `main` processes may run concurrently (each with OMP/OPENBLAS/MKL_NUM_THREADS = 2): the results file is
+updated under an exclusive `fcntl` lock on `results_cutoff_local.json.lock`, and finished n are skipped. Run time:
+about 39 minutes summed over the 36 production runs (largest single runs p = 1, n = 256 and p = 2, n = 128: 6 to
+8 minutes each); peak memory (ru_maxrss) at most 2373 MiB per process.

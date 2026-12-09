@@ -1,6 +1,5 @@
 """Tables and rates from results/*.json.
-Run: python analyze_rework.py  -> results/tables_rework.md,
-     results/analysis_rework.json"""
+Run: python analyze.py  -> results/tables.md, results/analysis.json"""
 import json
 import math
 import os
@@ -41,7 +40,7 @@ for p in (1, 2, 3):
         beta = S[0]['beta']
         pv = min(SIGMA * beta, p + 1)
         pg = min(p, (1 + SIGMA) * beta)
-        out.append(f"\n### p={p}, {label}, beta={beta:.4f}: predicted rate (Thm rates, upper bound) "
+        out.append(f"\n### p={p}, {label}, beta={beta:.4f}: predicted rate (Proposition 4.7, upper bound) "
                    f"min(sigma beta, p+1) = {pv:.3f}; best-approximation rate for grad(psi-psi_h) "
                    f"min(p, (1+sigma)beta) = {pg:.3f}\n")
         out.append('| n | nV | aspect | ' + ' | '.join(f'{nm} | rate' for _, nm in Q) +
@@ -235,6 +234,6 @@ for fn in ('conditioning_dps.json', 'conditioning_dps2.json'):
         out.append(f"| {r['p']} | {r['label']} | {r['n']} | {r['aspect_max']:.1e} | {r['dps']} | {r['err']:.6e} | "
                    f"{r['rel_diff_over_err']:.1e} | {r['check_eig']:.1e} | {r['cond_G']:.1e} |")
 
-open(os.path.join(HERE, 'results', 'tables_rework.md'), 'w').write('\n'.join(out) + '\n')
-json.dump(summ, open(os.path.join(HERE, 'results', 'analysis_rework.json'), 'w'), indent=1)
+open(os.path.join(HERE, 'results', 'tables.md'), 'w').write('\n'.join(out) + '\n')
+json.dump(summ, open(os.path.join(HERE, 'results', 'analysis.json'), 'w'), indent=1)
 print('\n'.join(out))

@@ -18,7 +18,7 @@
   "r1": 0.1,
   "r2": 0.9,
   "t_cut": 0.004,
-  "mesh": "locally graded (SM7.3, sm-eq:local)",
+  "mesh": "locally graded (SM7.2, eq. (SM7.1))",
   "tstar": 0.25,
   "quadrature": {
    "q": 10,

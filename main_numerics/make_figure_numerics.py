@@ -1,10 +1,10 @@
 """Figure 1 of section 5 (height 1.40 in): (a) domain and power mesh, (b), (c) h-convergence of C^0Q_1, C^0Q_2
 on power meshes and on the locally graded mesh.  Adapted from
-../stream_function_and_pversion/make_figures_rework.py (same data, panels resized to fit one row of the text width).
+../stream_function_and_pversion/make_figures.py (same data, panels resized to fit one row of the text width).
 Grey-scale, black text.
 Data: ../stream_function_and_pversion/results/stream_main_p{1,2}.json, stream_local_p{1,2}.json (only rows with
 reliability test value unc_err < 1e-2, i.e. all rows).
-Run: python make_figure_rework_s5.py  -> ../figures/rework_numerics.pdf"""
+Run: python make_figure_numerics.py  -> ../figures/numerics_lshape.pdf"""
 import json
 import os
 
@@ -16,7 +16,7 @@ import numpy as np  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, '..', 'stream_function_and_pversion', 'results')
-OUT = os.path.join(HERE, '..', 'figures', 'rework_numerics.pdf')
+OUT = os.path.join(HERE, '..', 'figures', 'numerics_lshape.pdf')
 SIGMA = 0.5444837367824639
 plt.rcParams.update({'font.size': 7, 'axes.linewidth': 0.7, 'lines.linewidth': 1.0, 'text.color': 'black',
                      'axes.labelcolor': 'black', 'xtick.color': 'black', 'ytick.color': 'black',

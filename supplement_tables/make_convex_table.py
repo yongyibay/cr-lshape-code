@@ -1,6 +1,6 @@
 """Compact LaTeX table for the paragraph "A singular convex corner and the second exponent".
 
-Reads only repro/convex/results/{exp1_main,exp2_main,proxy_tensor,proxy_oscfit}.json and writes
+Reads only ../convex_corner/results/{exp1_main,exp2_main,proxy_tensor,proxy_oscfit}.json and writes
   convex_table.tex            booktabs table (footnotesize, 7 data rows)
   convex_table_sources.json   every printed number with file, selector, field and unrounded value
 """

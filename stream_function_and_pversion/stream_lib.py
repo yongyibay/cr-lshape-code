@@ -1,14 +1,14 @@
 """Stream-function errors of the Ciarlet-Raviart method.
 
-Uses the local copies cr_lshape_numerics.py, mode_solver.py, bound_lib.py (copied from scripts/ and
-code/bound_check/; changed only to allow locally graded meshes and local import paths).
+Uses the local copies cr_lshape_numerics.py, mode_solver.py, bound_lib.py (copied from ../main_numerics/ and
+../bound_check/; changed only to allow locally graded meshes and local import paths).
 
 What is computed for C^0 Q_p (any mesh accepted by mode_solver.half_bp), test solution psi = S_1 b:
-  omega_h            : mode solver, omega_h = omega_f - P_H omega_f (eq:omega-f)
-  psi_h              : by (eq:CR1) with tau in Psi_h, psi_h in Psi_h solves a(psi_h, phi) = (omega_h, phi) for all phi in
-                       Psi_h (discrete Dirichlet problem with load omega_h; (eq:CR1) with tau in H_h then holds since
+  omega_h            : mode solver, omega_h = omega_f - P_H omega_f (2.7)
+  psi_h              : by (2.5a) with tau in Psi_h, psi_h in Psi_h solves a(psi_h, phi) = (omega_h, phi) for all phi in
+                       Psi_h (discrete Dirichlet problem with load omega_h; (2.5a) with tau in H_h then holds since
                        P_H omega_h = 0 and a(tau, psi_h) = 0, and V_h = H_h + Psi_h).  Solved in the mode basis.
-  zeta_h = J psi~ - psi_h in Psi_h : by Thm defect(c) and (eq:green-psi), a(zeta_h, phi) = (D + omega - omega_h, phi)
+  zeta_h = J psi~ - psi_h in Psi_h : by Theorem 3.1(c) and (2.1), a(zeta_h, phi) = (D + omega - omega_h, phi)
                        for phi in Psi_h; so zeta_h is the discrete Dirichlet solution with load D + omega - omega_h.
   Energies are evaluated as dual norms of loads in the mode basis (no differentiation of computed coefficient
   vectors, no cancellation on thin cells):
@@ -308,7 +308,7 @@ def evaluate(kind, p, n, beta, q=10, levels=40, hq=1 / 8, tail='mf', chunk_pts=4
              grad_ritz_err=np.sqrt(max(acc['EJ'] - sq['e_DD'], 0.0)), grad_psiD_minus_psih=np.sqrt(sq['e_ee']),
              psi_err=e['psi_err'], zeta_L2_dirichlet=e['zeta_dir'], zeta_L2_direct=e['J_minus_psih'],
              zeta_L2_diff=e['zeta_diff'], energies=sq)
-    # Corollary cor:stream bounds
+    # bounds of Corollary 3.8
     o['cor_grad_bound'] = np.sqrt(2) / np.pi * (o['norm_D'] + err)
     o['cor_grad_ratio'] = o['grad_zeta'] / o['cor_grad_bound']
     o['cor_L2_bound'] = o['psi_minus_J'] + 2 / np.pi ** 2 * (o['norm_D'] + err)

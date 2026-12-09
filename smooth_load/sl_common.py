@@ -1,11 +1,11 @@
 """Smooth-load test (f = 1) for the CR method on the L-shaped domain: shared code.
 
 Imports read-only:
-    scripts/cr_lshape_numerics.py           (module cr: Disc2D, knots, bs_eval, SIGMA)
-    code/convex_corner/mode_solver_bp.py   (Half1D with arbitrary half-interval breakpoints, ModeSolver)
+    ../main_numerics/cr_lshape_numerics.py  (module cr: Disc2D, knots, bs_eval, SIGMA)
+    ../convex_corner/mode_solver_bp.py      (Half1D with arbitrary half-interval breakpoints, ModeSolver)
 and redirects one module-level name of cr at run time:
     cr.breakpoints -> breakpoints2 (two-ended graded mesh t_j = I_{j/n}(beta, beta_c), mirrored), a copy of
-                      repro/convex/common.py:half_breakpoints/breakpoints2.
+                      ../convex_corner/common.py:half_breakpoints/breakpoints2.
 Disc2D is then called with beta = (beta, beta_c); it passes beta only to breakpoints.
 
 The load f = 1 enters only through the exact load matrix (1, B_i B_j)_Omega = sum over the three quadrants of
@@ -38,7 +38,7 @@ _GCACHE = {}
 
 def half_breakpoints(n, beta, beta_c):
     """t_j = I_{j/n}(beta, beta_c), j = 0..n (mpmath 50 digits, rounded once); beta_c = 1 gives (j/n)^beta.
-    Copy of repro/convex/common.py.  Nested: the levels n and 2n give identical floats at t = j/n = 2j/(2n)."""
+    Copy of ../convex_corner/common.py.  Nested: the levels n and 2n give identical floats at t = j/n = 2j/(2n)."""
     key = (n, float(beta), float(beta_c))
     if key not in _GCACHE:
         with mp.workdps(50):

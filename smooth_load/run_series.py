@@ -52,6 +52,7 @@ def main():
         series=name, kind=a.kind, p=a.p, label=a.label, beta=beta, beta_c=a.bc,
         predicted_rate=S.predicted_rate(a.p, beta, a.bc), sigma=S.SIGMA, kappa=S.KAPPA, rows=[])
     done = {r['n'] for r in res['rows']}
+    os.makedirs(os.path.join(RES, 'sol'), exist_ok=True)
     print(' '.join(sys.argv), time.strftime('%Y-%m-%d %H:%M:%S'), f'beta={beta:.6f}', flush=True)
     for n in [int(x) for x in a.ns.split(',')]:
         if n in done:
